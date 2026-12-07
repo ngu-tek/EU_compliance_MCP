@@ -6,6 +6,7 @@
  * Usage: npx tsx scripts/ingest-eurlex.ts <celex_id> <output_file> [--browser]
  * Example: npx tsx scripts/ingest-eurlex.ts 32016R0679 data/seed/gdpr.json
  * Example (with browser): npx tsx scripts/ingest-eurlex.ts 32016R0679 data/seed/gdpr.json --browser
+ * Example (Cellar API): npx tsx scripts/ingest-eurlex.ts 32024R1624 data/seed/amlr.json --cellar
  */
 
 import { writeFileSync } from 'fs';
@@ -203,6 +204,8 @@ const REGULATION_METADATA: Record<string, { id: string; full_name: string; effec
   '32014R1286': { id: 'PRIIPS', full_name: 'PRIIPs Regulation', effective_date: '2018-01-01' },
   '32009L0065': { id: 'UCITS', full_name: 'UCITS Directive', effective_date: '2011-07-01' },
   '32023R1113': { id: 'TFR', full_name: 'Transfer of Funds Regulation', effective_date: '2024-12-30' },
+  '32024R1624': { id: 'AMLR', full_name: 'Anti-Money Laundering Regulation', effective_date: '2027-07-10' },
+  '32024L1640': { id: 'AMLD6', full_name: 'Sixth Anti-Money Laundering Directive', effective_date: '2027-07-10' },
   // Proposed financial regulations (COM documents)
   '52023PC0366': { id: 'PSD3', full_name: 'Payment Services Directive 3 (Proposed)' },
   '52023PC0367': { id: 'PSR', full_name: 'Payment Services Regulation (Proposed)' },
@@ -250,7 +253,35 @@ const REGULATION_METADATA: Record<string, { id: string; full_name: string; effec
   '32025R1126': { id: 'MICA_ITS_ART_AUTH_FORMS', full_name: 'Commission Implementing Regulation (EU) 2025/1126 — ITS on forms for ART authorisation applications' },
 };
 
-async function fetchEurLexHtml(celexId: string, useBrowser = false): Promise<string> {
+/**
+ * Fetch the English XHTML of a CELEX document from the Publications Office
+ * Cellar repository. Cellar serves the same converted text as EUR-Lex through
+ * HTTP content negotiation and has no WAF challenge.
+ */
+export async function fetchCellarHtml(celexId: string): Promise<string> {
+  const url = `https://publications.europa.eu/resource/celex/${celexId}`;
+  console.log(`Fetching from Cellar: ${url}`);
+
+  const response = await fetch(url, {
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (compatible; EU-Compliance-MCP/1.0; +https://github.com/Ansvar-Systems/EU_compliance_MCP)',
+      'Accept': 'application/xhtml+xml',
+      'Accept-Language': 'eng',
+    },
+  });
+
+  if (!response.ok) {
+    throw new Error(`Failed to fetch from Cellar: ${response.status} ${response.statusText}`);
+  }
+
+  return response.text();
+}
+
+async function fetchEurLexHtml(celexId: string, useBrowser = false, useCellar = false): Promise<string> {
+  if (useCellar) {
+    return fetchCellarHtml(celexId);
+  }
+
   if (useBrowser) {
     console.log('Using Puppeteer to bypass WAF...');
     return fetchEurLexWithBrowser(celexId);
@@ -481,13 +512,13 @@ function parseArticles(html: string, celexId: string): { articles: Article[]; de
   return { articles: deduplicatedArticles, definitions };
 }
 
-async function ingestRegulation(celexId: string, outputPath: string, useBrowser = false): Promise<void> {
+async function ingestRegulation(celexId: string, outputPath: string, useBrowser = false, useCellar = false): Promise<void> {
   const metadata = REGULATION_METADATA[celexId];
   if (!metadata) {
     console.warn(`Unknown CELEX ID: ${celexId}. Using generic metadata.`);
   }
 
-  const html = await fetchEurLexHtml(celexId, useBrowser);
+  const html = await fetchEurLexHtml(celexId, useBrowser, useCellar);
   console.log(`Fetched ${html.length} bytes`);
 
   // Parse recitals BEFORE articles
@@ -557,14 +588,16 @@ const isMain = process.argv[1] === fileURLToPath(import.meta.url);
 if (isMain) {
   const args = process.argv.slice(2);
   const useBrowser = args.includes('--browser');
-  const [celexId, outputPath] = args.filter(arg => arg !== '--browser');
+  const useCellar = args.includes('--cellar');
+  const [celexId, outputPath] = args.filter(arg => arg !== '--browser' && arg !== '--cellar');
 
   if (!celexId || !outputPath) {
-    console.log('Usage: npx tsx scripts/ingest-eurlex.ts <celex_id> <output_file> [--browser]');
+    console.log('Usage: npx tsx scripts/ingest-eurlex.ts <celex_id> <output_file> [--browser | --cellar]');
     console.log('Example: npx tsx scripts/ingest-eurlex.ts 32016R0679 data/seed/gdpr.json');
     console.log('Example (with browser): npx tsx scripts/ingest-eurlex.ts 32016R0679 data/seed/gdpr.json --browser');
     console.log('\nOptions:');
     console.log('  --browser    Use Puppeteer to bypass EUR-Lex WAF challenges');
+    console.log('  --cellar     Fetch from the Publications Office Cellar API (no WAF)');
     console.log('\nKnown CELEX IDs:');
     Object.entries(REGULATION_METADATA).forEach(([id, meta]) => {
       console.log(`  ${id} - ${meta.id} (${meta.full_name})`);
@@ -576,7 +609,7 @@ if (isMain) {
     console.log('Browser mode enabled - using Puppeteer to fetch content\n');
   }
 
-  ingestRegulation(celexId, outputPath, useBrowser).catch(err => {
+  ingestRegulation(celexId, outputPath, useBrowser, useCellar).catch(err => {
     console.error('Error:', err);
     process.exit(1);
   });
