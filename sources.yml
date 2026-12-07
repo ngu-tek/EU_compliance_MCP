@@ -48,6 +48,51 @@ sources:
     update_mechanism: manual curation
     update_frequency: quarterly
 
+  - name: Publications Office Cellar
+    url: https://publications.europa.eu/resource/celex
+    authority: primary
+    description: >
+      Official machine access to the same EUR-Lex texts, by CELEX number. Used for
+      AMLR (32024R1624) and AMLD6 (32024L1640).
+    data_types:
+      - articles
+      - recitals
+      - definitions
+    ingestion_method: HTTP fetch with Accept xhtml+xml (ingest-eurlex.ts --cellar)
+    ingestion_scripts:
+      - scripts/ingest-eurlex.ts
+    update_mechanism: manual
+    update_frequency: as-needed
+
+  - name: AMLA
+    url: https://www.amla.europa.eu
+    authority: regulatory guidance
+    description: >
+      EU Anti-Money Laundering Authority. Guidelines, explainers, final reports on
+      draft RTS/ITS and consultation papers under AMLR and AMLD6.
+    data_types:
+      - guidance sections
+    ingestion_method: PDF fetch and section parse
+    ingestion_scripts:
+      - scripts/ingest-aml-guidance.ts
+    update_mechanism: manual
+    update_frequency: as-needed
+
+  - name: EBA
+    url: https://www.eba.europa.eu
+    authority: regulatory guidance
+    description: >
+      European Banking Authority AML/CFT guidelines: ML/TF risk factors (incl. CASP
+      Guideline 21), restrictive measures, Travel Rule, compliance officer, remote
+      onboarding and access to financial services.
+    data_types:
+      - guidance sections
+    ingestion_method: PDF fetch and section parse
+    ingestion_scripts:
+      - scripts/ingest-aml-guidance.ts
+    update_mechanism: manual
+    update_frequency: as-needed
+
 derived_data:
   - name: Applicability Rules
     description: >

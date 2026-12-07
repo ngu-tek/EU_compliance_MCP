@@ -1,0 +1,1024 @@
+{
+  "id": "EBA_GL_2022_05",
+  "title": "Guidelines on policies and procedures in relation to compliance management and the role of the AML/CFT compliance officer",
+  "issuing_body": "EBA",
+  "document_reference": "EBA/GL/2022/05",
+  "date_published": "2022-06-14",
+  "related_regulation": "AMLR",
+  "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2022/EBA-GL-2022-05%20GLs%20on%20AML%20compliance%20officers/1035126/Guidelines%20on%20AMLCFT%20compliance%20officers.pdf",
+  "pdf_url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2022/EBA-GL-2022-05%20GLs%20on%20AML%20compliance%20officers/1035126/Guidelines%20on%20AMLCFT%20compliance%20officers.pdf",
+  "status": "current",
+  "metadata": {
+    "legal_basis": "Directive (EU) 2015/849 Art 8, 46"
+  },
+  "sections": [
+    {
+      "section_number": "4.1",
+      "title": "The role and responsibilities of the management body in the AML/CFT framework and of the",
+      "content": "4.1 The role and responsibilities of the management body in the AML/CFT framework and of the\nsenior manager responsible for AML/CFT 14",
+      "parent_section": "4"
+    },
+    {
+      "section_number": "4.2",
+      "title": "The role and responsibilities of the AML/CFT compliance officer 18",
+      "content": "4.2 The role and responsibilities of the AML/CFT compliance officer 18",
+      "parent_section": "4"
+    },
+    {
+      "section_number": "4.3",
+      "title": "Organisation of the AML/CFT compliance function at group level 30",
+      "content": "4.3 Organisation of the AML/CFT compliance function at group level 30",
+      "parent_section": "4"
+    },
+    {
+      "section_number": "5",
+      "title": "Accompanying documents 33",
+      "content": "5. Accompanying documents 33",
+      "parent_section": null
+    },
+    {
+      "section_number": "5.1",
+      "title": "Cost-benefit analysis / impact assessment 33",
+      "content": "5.1 Cost-benefit analysis / impact assessment 33",
+      "parent_section": "5"
+    },
+    {
+      "section_number": "5.2",
+      "title": "Overview of questions for consultation 38",
+      "content": "5.2 Overview of questions for consultation 38",
+      "parent_section": "5"
+    },
+    {
+      "section_number": "5.3",
+      "title": "Views of the Banking Stakeholder Group (BSG) 39",
+      "content": "5.3 Views of the Banking Stakeholder Group (BSG) 39",
+      "parent_section": "5"
+    },
+    {
+      "section_number": "5.4",
+      "title": "Feedback on the public consultation and on the opinion of the BSG 44",
+      "content": "5.4 Feedback on the public consultation and on the opinion of the BSG 44\nSummary of responses to the consultation and the EBA’s analysis 46\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n3\nExecutive Summary",
+      "parent_section": "5"
+    },
+    {
+      "section_number": "1",
+      "title": "The AML/CFT compliance function is central to credit or financial institutions’ AML/CFT efforts.",
+      "content": "1. The AML/CFT compliance function is central to credit or financial institutions’ AML/CFT efforts.\nThis is why Directive (EU) 2015/849 of the European Parliament and of the Council of 20 May 2015\non the prevention of the use of the financial system for the purposes of money laundering or\nterrorist financing requires that credit or financial institutions appoint an AML/CFT compliance\nofficer at the management level. It also provides that credit or financial institutions that have a\nmanagement body identify the member of the management body who is ultimately responsible for\nthe implementation of the law, regulations and administrative provisions necessary to comply with\nAML/CFT requirements. It does not set out in detail how these provisions should be applied.",
+      "parent_section": null
+    },
+    {
+      "section_number": "2",
+      "title": "Through these guidelines, the EBA will create a common understanding, by competent",
+      "content": "2. Through these guidelines, the EBA will create a common understanding, by competent\nauthorities and credit or financial institutions, of credit or financial institutions’ AML/CFT\ngovernance arrangements. A common understanding, which is applied consistently and enforced\nas necessary, is key to strengthening the EU’s AML/CFT defences.",
+      "parent_section": null
+    },
+    {
+      "section_number": "3",
+      "title": "These guidelines set clear expectations of the role, tasks and responsibilities of the AML/CFT",
+      "content": "3. These guidelines set clear expectations of the role, tasks and responsibilities of the AML/CFT\ncompliance officer and the management body. They specify that credit or financial institutions\nshould appoint one member of their management body who will ultimately be responsible for the\nimplementation of the AML/CFT obligations, and clarify the tasks and functions of that person. They\nalso describe the roles and responsibilities of the AML/CFT compliance officer, when this person is\nappointed by the management body pursuant to the proportionality criteria. When the credit or\nfinancial institution is part of a group, the guidelines prescribe that a group AML/CFT compliance\nofficer should be appointed and clarify this person’s tasks and responsibilities.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4",
+      "title": "These guidelines apply to all existing management body structures and do not advocate any",
+      "content": "4. These guidelines apply to all existing management body structures and do not advocate any\nparticular structure. They complement, but do not replace, relevant guidelines issued by the\nEuropean Supervisory Authorities on wider governance arrangements and suitability checks.\nNext steps\nThe guidelines will be translated into the official EU languages and published on the EBA website.\nThe deadline for competent authorities to report whether they comply with the guidelines will be\ntwo months after the publication of the translations. The guidelines will apply from 1\nDecember 2022.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n4\nBackground and rationale\nBackground",
+      "parent_section": null
+    },
+    {
+      "section_number": "5#2",
+      "title": "Directive (EU) 2015/849 of the European Parliament and of the Council of 20 May 2015 on the",
+      "content": "5. Directive (EU) 2015/849 of the European Parliament and of the Council of 20 May 2015 on the\nprevention of the use of the financial system for the purposes of money laundering or terrorist\nfinancing requires that credit or financial institutions have in place policies, controls and procedures\nto mitigate and manage effectively the risks of money laundering and terrorist financing (ML/TF).\nIn accordance with Article 8(4) of this Directive, where appropriate with regard to the size and\nnature of the business, credit or financial institutions have to appoint a compliance officer at the\nmanagement level. Article 46(4) further provides that credit or financial institutions that have a\nmanagement body also identify the member of the management body who is ultimately\nresponsible for the implementation of the law, regulations and administrative provisions necessary\nto comply with AML/CFT requirements.",
+      "parent_section": null
+    },
+    {
+      "section_number": "6",
+      "title": "These provisions complement requirements in other sectoral laws that relate to credit or financial",
+      "content": "6. These provisions complement requirements in other sectoral laws that relate to credit or financial\ninstitutions’ governance and risk management systems, and suitability requirements for senior\nfunction holders.",
+      "parent_section": null
+    },
+    {
+      "section_number": "7",
+      "title": "In 2017, in its Supranational Risk Assessment, the European Commission asked the ESAs to develop",
+      "content": "7. In 2017, in its Supranational Risk Assessment, the European Commission asked the ESAs to develop\nguidance to clarify the role of AML/CFT compliance officers in credit or financial institutions. At the\ntime, the ESAs considered that existing guidelines on internal governance were sufficient to fulfil\nthe Commission’s request.",
+      "parent_section": null
+    },
+    {
+      "section_number": "8",
+      "title": "There have, however, been a number of reports that suggest that the requirements set out in",
+      "content": "8. There have, however, been a number of reports that suggest that the requirements set out in\nDirective (EU) 2015/849 have been implemented unevenly across different sectors and Member\nStates, and that they are not always applied effectively. This can have adverse consequences for\nthe integrity of the EU’s financial system.",
+      "parent_section": null
+    },
+    {
+      "section_number": "9",
+      "title": "For example,",
+      "content": "9. For example,\na) In their 2017 Joint Opinion on the risks of money laundering and terrorist financing affecting\nthe Union’s financial sector\n1\n, the European Supervisory Authorities (ESAs) considered that the\nUnion’s financial sector was exposed to money laundering and terrorist financing (ML/TF) risks\narising from ineffective AML/CFT systems and controls. Findings from national supervisors\npointed to a number of causes for these shortcomings. These included senior management of\nsome credit or financial institutions affording low priority to AML/CFT issues, in particular when\npaired with a corporate culture that pursues profits at the expense of robust compliance. This\nlack of senior management buy-in meant that ensuring adequate resources and hiring suitably\nqualified staff for AML/CFT roles were not seen as a priority, which appeared to affect the\nquality of financial institutions’ AML/CFT controls.\n1\nJC/2017/07 of 20 February 2017\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n5\nb) The 2019 Report from the Commission to the European Parliament and the Council on the\nassessment of recent alleged money laundering cases involving EU credit institutions\n2\nfound\nthat many credit institutions in the Commission’s sample had not established adequate risk\nmanagement systems and controls. The analysis revealed deficiencies in credit institutions’\nanti-money laundering/countering the financing of terrorism-related governance\narrangements (including the ‘three lines of defence’), their internal reporting, group policies\nand senior managements’ responsibilities and accountability.\nc) The EBA found in its 2019/2020 AML/CFT reviews of competent authorities’ approaches to the\nAML/CFT supervision of banks\n3\nthat AML/CFT supervisors in some Member States did not\ninteract with financial institutions’ senior management because there was no legal or\nregulatory requirement in those Member States to appoint an AML/CFT compliance officer at\na level that was sufficiently senior to report to the financial institution’s senior management\nbody. As a result, in those Member States there was a risk that AML/CFT supervision may not\nbe effective.\nd) The EBA noted in its 2021 Opinion on the risks of money laundering and terrorist financing\naffecting the European Union’s financial sector\n4\nthat there was still a sizeable proportion of\ncompetent authorities that considered that the quality of some controls had remained poor\nand many competent authorities identified persisting deficiencies in some key controls.\nRationale\n10.The EBA has a legal duty to prevent the use of the EU’s financial system for ML/TF purposes, and a\nmandate to lead, monitor and coordinate the EU financial sector’s fight against ML/TF. Through\nthese guidelines, the EBA aims to achieve a common understanding, by competent authorities and\ncredit or financial institutions, of the role and responsibilities of\na. the AML/CFT compliance officer; and\nb. the management body with regard to AML/CFT or the senior manager where no\nmanagement body exists.\n11.A common understanding of the role and responsibilities of AML/CFT compliance officers and the\nmanagement body or senior manager, which is applied and enforced consistently, is important to\nensure that credit or financial institutions in all Member States implement sound and effective\nAML/CFT systems and controls and to protect the EU’s financial sector from financial crime.\nOverview",
+      "parent_section": null
+    },
+    {
+      "section_number": "12",
+      "title": "In particular, these guidelines set out provisions on:",
+      "content": "12. In particular, these guidelines set out provisions on:\n2\nhttps://ec.europa.eu/info/sites/info/files/report_assessing_recent_alleged_money-\nlaundering_cases_involving_eu_credit_institutions.pdf\n3\nEBA/Rep/2020/06\n4\nEBA/Op/2021/04 of 3 March 2021\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n6",
+      "parent_section": null
+    },
+    {
+      "section_number": "1#2",
+      "title": "The role and responsibilities of the management body in the AML/CFT framework and of the",
+      "content": "1. The role and responsibilities of the management body in the AML/CFT framework and of the\nsenior manager responsible for AML/CFT: Guideline 4.1 specifies the duties and tasks of the\nmanagement body in the AML/CFT framework.",
+      "parent_section": null
+    },
+    {
+      "section_number": "2#2",
+      "title": "The role and responsibilities of the AML/CFT compliance officer: Guideline 4.2 specifies the",
+      "content": "2. The role and responsibilities of the AML/CFT compliance officer: Guideline 4.2 specifies the\nneed to appoint an AML/CFT compliance officer at a level which entails the powers to propose,\non his/her own initiative, all necessary or appropriate measures to ensure the compliance and\neffectiveness of the internal AML/CFT measures to the management body in its supervisory\nand management function. Guideline 4.2 also specifies the suitability requirements for the role\nof AML/CFT compliance officer as well as explaining the roles and responsibilities of the person\nemployed in this role.",
+      "parent_section": null
+    },
+    {
+      "section_number": "3#2",
+      "title": "The organisation of the AML/CFT compliance function at group level: Guideline 4.3 sets out",
+      "content": "3. The organisation of the AML/CFT compliance function at group level: Guideline 4.3 sets out\nspecific roles and responsibilities and clarifies the reporting lines in respect of the role of the\nAML/CFT compliance officer function at a group level, in order to ensure that shortcomings in\nthe AML/CFT framework affecting the entire group or a large part of the group are addressed\neffectively.",
+      "parent_section": null
+    },
+    {
+      "section_number": "13",
+      "title": "The provisions set out in these guidelines should be applied in a manner that is effective and",
+      "content": "13. The provisions set out in these guidelines should be applied in a manner that is effective and\nproportionate to the credit or financial institution’s type, size and internal organisation, the nature,\nscope and complexity of its activities, and the ML/TF risks to which the credit or financial institution\nis exposed.\nInteraction with other guidelines\n14.The guidelines complement the following ESAs guidelines:\n• the EBA guidelines on internal governance under Directive 2013/36/EU\n5\n;\n• the joint EBA and ESMA guidelines on the assessment of the suitability of members of the\nmanagement body and key function holders\n6\n;\n• the ESMA guidelines on certain aspects of the MiFID II compliance function requirements\n7\n;\n• the EIOPA guidelines on system of governance\n8\n;\n• the EBA guidelines on outsourcing arrangements\n9\n;\n• the EIOPA guidelines on outsourcing to cloud service providers\n10\n;\n5\nEBA/GL/2021/05\n6\nESMA35-36-2319, EBA/GL/2021/06\n7\nESMA35-36-1946\n8\nEIOPA-BoS-14/253 EN\n9\nEBA/GL/2019/02\n10\nEIOPA-BoS-20-002\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n7\n• the ESMA guidelines on outsourcing to cloud service providers\n11\n; and\n• the EBA guidelines on cooperation and information exchange between prudential supervisors,\nAML/CFT supervisors and Financial Intelligence Units under Directive 2013/36/EU\n12\n.\n11\nESMA50-157-2403\n12\nEBA/GL/2021/15\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n8\nGuidelines\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n9\nEBA/GL/2022/05\n14 June 2022\nGuidelines\non policies and procedures in relation to compliance management\nand the role and responsibilities of the AML/CFT Compliance\nOfficer under Article 8 and Chapter VI of Directive (EU) 2015/849\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n10",
+      "parent_section": null
+    },
+    {
+      "section_number": "1#3",
+      "title": "Compliance and reporting",
+      "content": "1. Compliance and reporting\nobligations\nStatus of these guidelines",
+      "parent_section": null
+    },
+    {
+      "section_number": "1#4",
+      "title": "This document contains guidelines issued pursuant to Article 16 of Regulation (EU) No",
+      "content": "1. This document contains guidelines issued pursuant to Article 16 of Regulation (EU) No\n1093/2010\n13\n. In accordance with Article 16(3) of Regulation (EU) No 1093/2010, competent\nauthorities and credit or financial institutions must make every effort to comply with the guidelines.",
+      "parent_section": null
+    },
+    {
+      "section_number": "2#3",
+      "title": "Guidelines set the EBA view of appropriate supervisory practices within the European",
+      "content": "2. Guidelines set the EBA view of appropriate supervisory practices within the European\nSystem of Financial Supervision or of how Union law should be applied in a particular area.\nCompetent authorities as defined in Article 4(2) of Regulation (EU) No 1093/2010 to whom\nguidelines apply should comply by incorporating them into their practices as appropriate (e.g. by\namending their legal framework or their supervisory processes), including where guidelines are\ndirected primarily at institutions.\nReporting requirements",
+      "parent_section": null
+    },
+    {
+      "section_number": "3#3",
+      "title": "According to Article 16(3) of Regulation (EU) No 1093/2010, competent authorities must",
+      "content": "3. According to Article 16(3) of Regulation (EU) No 1093/2010, competent authorities must\nnotify the EBA as to whether they comply or intend to comply with these guidelines, or otherwise\nwith reasons for non-compliance, by 21/11/2022. In the absence of any notification by this\ndeadline, competent authorities will be considered by the EBA to be non-compliant. Notifications\nshould be sent by submitting the form available on the EBA website with the reference\n‘EBA/GL/2022/05’. Notifications should be submitted by persons with appropriate authority to\nreport compliance on behalf of their competent authorities. Any change in the status of compliance\nmust also be reported to the EBA.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4#2",
+      "title": "Notifications will be published on the EBA website, in line with Article 16(3).",
+      "content": "4. Notifications will be published on the EBA website, in line with Article 16(3).\n13\nRegulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a\nEuropean Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing\nCommission Decision 2009/78/EC (OJ L 331, 15.12.2010, p.12)\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n11",
+      "parent_section": null
+    },
+    {
+      "section_number": "2#4",
+      "title": "Subject matter, scope and definitions",
+      "content": "2. Subject matter, scope and definitions\nSubject matter and scope of application",
+      "parent_section": null
+    },
+    {
+      "section_number": "5#3",
+      "title": "These guidelines specify the role, tasks and responsibilities of the AML/CFT compliance",
+      "content": "5. These guidelines specify the role, tasks and responsibilities of the AML/CFT compliance\nofficer, the management body and senior manager in charge of AML/CFT compliance as well as\ninternal policies, controls and procedures, as referred to in Article 8, and Article 45 and Article 46\nof Directive (EU) 2015/849.",
+      "parent_section": null
+    },
+    {
+      "section_number": "6#2",
+      "title": "These guidelines apply to credit or financial institutions as defined in Article 3(1) and 3(2)",
+      "content": "6. These guidelines apply to credit or financial institutions as defined in Article 3(1) and 3(2)\nof Directive (EU) 2015/849. These guidelines apply to all existing management body structures,\nirrespective of the board structure used (a unitary and/or a dual board structure and/or another\nstructure) across Member States.",
+      "parent_section": null
+    },
+    {
+      "section_number": "7#2",
+      "title": "The terms ‘management body in its management function’ and ‘management body in its",
+      "content": "7. The terms ‘management body in its management function’ and ‘management body in its\nsupervisory function’ are used throughout these guidelines without referring to any governance\nstructure, and references to the management (executive) or supervisory (non-executive) function\nshould be understood as applying to the bodies or members of the management body responsible\nfor that function in accordance with national law. National company law may contain specific\nprovisions regarding the management body and these guidelines apply without prejudice to these\nprovisions.\nAddressees",
+      "parent_section": null
+    },
+    {
+      "section_number": "8#2",
+      "title": "These guidelines are addressed to competent authorities as defined in Article 4(2) (iii) of",
+      "content": "8. These guidelines are addressed to competent authorities as defined in Article 4(2) (iii) of\nRegulation (EU) No 1093/2010. They are also addressed to credit or financial institutions as defined\nin Article 3(1) and 3(2) of Directive (EU) 2015/849, which are financial sector operators referred to\nin Article 4(1a) of Regulation (EU) No 1093/2010.\nDefinitions",
+      "parent_section": null
+    },
+    {
+      "section_number": "9#2",
+      "title": "Unless otherwise specified, the terms used and defined in Directive (EU) 2015/849 have",
+      "content": "9. Unless otherwise specified, the terms used and defined in Directive (EU) 2015/849 have\nthe same meaning in these guidelines. In addition, for the purposes of these guidelines, the\nfollowing definitions apply:\nManagement body\nmeans the credit or financial institution’s\nbody or bodies, which are appointed in\naccordance with national law, and are\nempowered to set the strategy, objectives\nand overall direction of the credit or\nfinancial institution, and which oversee and\nmonitor management decision-making, and\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n12\ninclude the persons who effectively direct\nthe business of the said institution.\nManagement body in its supervisory function means the management body acting in its\nrole of overseeing and monitoring\nmanagement decision-making.\nManagement body in its management function means the management body acting in its\nrole of day-to-day management of the\ncredit or financial institution.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n13",
+      "parent_section": null
+    },
+    {
+      "section_number": "3#4",
+      "title": "Implementation",
+      "content": "3. Implementation\nDate of application",
+      "parent_section": null
+    },
+    {
+      "section_number": "10",
+      "title": "These guidelines apply from 1 December 2022.",
+      "content": "10. These guidelines apply from 1 December 2022.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n14",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.1#2",
+      "title": "The role and responsibilities of the management body in the",
+      "content": "4.1 The role and responsibilities of the management body in the\nAML/CFT framework and of the senior manager responsible for\nAML/CFT",
+      "parent_section": "4"
+    },
+    {
+      "section_number": "11",
+      "title": "The management body should be responsible for approving the credit or financial",
+      "content": "11. The management body should be responsible for approving the credit or financial\ninstitution’s overall AML/CFT strategy and for overseeing its implementation. To this end, it should\ncollectively possess adequate knowledge, skills and experience to be able to understand the ML/TF\nrisks related to the credit or financial institution’s activities and business model, including the\nknowledge of the national legal and regulatory framework relating to the prevention of ML/TF.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.1.1",
+      "title": "The role of the management body in its supervisory function in the AML/CFT",
+      "content": "4.1.1 The role of the management body in its supervisory function in the AML/CFT\nframework",
+      "parent_section": "4.1"
+    },
+    {
+      "section_number": "12#2",
+      "title": "The management body in its supervisory function should be responsible for overseeing and",
+      "content": "12. The management body in its supervisory function should be responsible for overseeing and\nmonitoring the implementation of the internal governance and internal control framework to\nensure compliance with applicable requirements in the context of the prevention of money\nlaundering and terrorism financing (ML/TF).",
+      "parent_section": null
+    },
+    {
+      "section_number": "13#2",
+      "title": "In addition to the provisions set out in the ESAs’ guidelines on internal governance",
+      "content": "13. In addition to the provisions set out in the ESAs’ guidelines on internal governance\n14\n, as\napplicable, a credit or financial institution’s management body in its supervisory function should:\na) be informed of the results of the business-wide ML/TF risk assessment;\nb) oversee and monitor the extent to which the AML/CFT policies and procedures are adequate\nand effective in light of the ML/TF risks to which the credit or financial institution is exposed\nand take appropriate steps to ensure remedial measures are taken where necessary;\nc) at least once a year, review the activity report of the AML/CFT compliance officer and obtain\ninterim updates more frequently for activities that expose the credit or financial institution to\nhigher ML/TF risks;\nd) at least once a year, assess the effective functioning of the AML/CFT compliance function,\nincluding by taking into account the conclusions of any AML/CFT-related internal and/or\nexternal audits that may have been carried out, including with regard to the appropriateness\nof the human and technical resources allocated to the AML/CFT compliance officer.",
+      "parent_section": null
+    },
+    {
+      "section_number": "14",
+      "title": "The management body in its supervisory function should ensure that the member of the",
+      "content": "14. The management body in its supervisory function should ensure that the member of the\nmanagement body referred to in section 4.1.3. or where applicable the senior manager referred to\n14\nEBA guidelines on internal governance under Directive 2013/36/EU: EBA/GL/2021/05; ESMA guidelines on certain\naspects of the MiFID II compliance function requirements: ESMA35-36-1946; EIOPA guidelines on system of governance:\nEIOPA-BoS-14/253 EN\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n15\nin section 4.1.4., who is responsible for the implementation of the laws, regulations and\nadministrative provisions necessary to comply with Directive (EU) 2015/849:\na) has the knowledge, skills and experience necessary to identify, assess and manage the ML/TF\nrisks to which the credit or financial institution is exposed, and the implementation of AML/CFT\npolicies, controls and procedures;\nb) has a good understanding of the credit or financial institution’s business model and the sector\nin which it operates and the extent to which this business model exposes the credit or financial\ninstitution to ML/TF risks;\nc) is informed in a timely manner of decisions that may affect the risks to which the credit or\nfinancial institution is exposed.",
+      "parent_section": null
+    },
+    {
+      "section_number": "15",
+      "title": "The management body in its supervisory function should have access to and take into",
+      "content": "15. The management body in its supervisory function should have access to and take into\naccount data and information of sufficient detail and quality to enable it to discharge its AML/CFT\nfunctions effectively. At a minimum, the management body in its supervisory function should have\ntimely and direct access to the activity report of the AML/CFT compliance officer, the report of the\ninternal audit function, the findings and observations of external auditors, where applicable, as well\nas the findings of the competent authority, relevant communications with the FIU and supervisory\nmeasures or sanctions imposed.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.1.2",
+      "title": "The role of the management body in its management function in the AML/CFT",
+      "content": "4.1.2. The role of the management body in its management function in the AML/CFT\nframework",
+      "parent_section": "4.1"
+    },
+    {
+      "section_number": "16",
+      "title": "In relation to internal policies, controls and procedures referred to in Articles 8(3) and 8(4)",
+      "content": "16. In relation to internal policies, controls and procedures referred to in Articles 8(3) and 8(4)\nof Directive (EU) 2015/849, a credit or financial institution’s management body in its management\nfunction should:\na) implement the appropriate and effective organisational and operational structure necessary to\ncomply with the AML/CFT strategy adopted by the management body, paying particular\nattention to the sufficient authority and the appropriateness of the human and technical\nresources allocated to the AML/CFT compliance officer function, including the need for a\ndedicated AML/CFT unit to assist the AML/CFT compliance officer;\nb) ensure implementation of internal AML/CFT policies and procedures;\nc) review the AML/CFT compliance officer’s activity report, at least annually;\nd) ensure adequate, timely and sufficiently detailed AML/CFT reporting to the competent\nauthority;\ne) where operational functions of the AML/CFT compliance officer are outsourced, ensure\ncompliance with the ESAs guidelines on outsourcing arrangements\n15\nand ESAs guidelines on\n15\nEBA guidelines on outsourcing arrangements: EBA/GL/2019/02; EIOPA guidelines on outsourcing to cloud service\nproviders: EIOPA-BoS-20-002; ESMA guidelines on outsourcing to cloud service providers: ESMA50-157-2403\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n16\ninternal governance\n16\n, where applicable, and receive regular reporting from the service\nprovider to inform the management body.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.1.3",
+      "title": "Identification of the member of the management body responsible for AML/CFT",
+      "content": "4.1.3. Identification of the member of the management body responsible for AML/CFT",
+      "parent_section": "4.1"
+    },
+    {
+      "section_number": "17",
+      "title": "The member of the management body to be identified in accordance with Article 46(4) of",
+      "content": "17. The member of the management body to be identified in accordance with Article 46(4) of\nDirective (EU) 2015/849 should, in particular, have sufficient knowledge, skills and experience\nregarding ML/TF risks, and the implementation of AML/CFT policies, controls and procedures, with\na good understanding of the credit or financial institution’s business model and the sector in which\nthe credit or financial institution operates.",
+      "parent_section": null
+    },
+    {
+      "section_number": "18",
+      "title": "The member of the management body referred to in Article 46(4) of Directive (EU)",
+      "content": "18. The member of the management body referred to in Article 46(4) of Directive (EU)\n2015/849 should commit sufficient time and have sufficient resources to perform his/her AML/CFT\nduties effectively. He/she should report comprehensively about his/her tasks as mentioned in\nsection 4.1.5. and regularly inform, where necessary and without undue delay, the management\nbody in its supervisory function.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.1.4",
+      "title": "Identification of a senior manager responsible for AML/CFT where no management",
+      "content": "4.1.4. Identification of a senior manager responsible for AML/CFT where no management\nbody is in place",
+      "parent_section": "4.1"
+    },
+    {
+      "section_number": "19",
+      "title": "Where no management body is in place, the credit or financial institution should appoint a",
+      "content": "19. Where no management body is in place, the credit or financial institution should appoint a\nsenior manager who is ultimately responsible for the implementation of the laws, regulations and\nadministrative provisions necessary to comply with Directive (EU) 2015/849, with sufficient time,\nresources and authority to perform his/her duties effectively.",
+      "parent_section": null
+    },
+    {
+      "section_number": "20",
+      "title": "The senior manager referred to in paragraph 19 should have sufficient knowledge, skills",
+      "content": "20. The senior manager referred to in paragraph 19 should have sufficient knowledge, skills\nand experience regarding ML/TF risks, and the implementation of AML/CFT policies, controls and\nprocedures, with a good understanding of the credit or financial institution’s business model and\nthe sector in which the credit or financial institution operates. In addition, he/she should be given\nsufficient time, resources and authority to perform his/her duties effectively.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.1.5",
+      "title": "Tasks and role of the member of the management body or senior manager",
+      "content": "4.1.5. Tasks and role of the member of the management body or senior manager\nresponsible for AML/CFT",
+      "parent_section": "4.1"
+    },
+    {
+      "section_number": "21",
+      "title": "Without prejudice to the overall and collective responsibility of the management body,",
+      "content": "21. Without prejudice to the overall and collective responsibility of the management body,\nwhen appointing the member of the management body, or the senior manager referred to in\nparagraphs 17 and 19, credit or financial institutions should identify and take into account potential\nconflicts of interest and take steps to avoid or mitigate them.",
+      "parent_section": null
+    },
+    {
+      "section_number": "22",
+      "title": "The member of the management body, or the senior manager where designated,",
+      "content": "22. The member of the management body, or the senior manager where designated,\nresponsible for AML/CFT should ensure that the entire management body, or the senior\nmanagement where no management body is in place, is aware of the impact of ML/TF risks on their\nbusiness-wide risk profile. The responsibilities of the member of the management body, or the\nsenior manager where designated, responsible for AML/CFT, in view of the performance of their\n16\nEBA guidelines on internal governance under Directive 2013/36/EU, EBA/GL/2021/05 of 2 July 2021\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n17\ntask as referred to in Article 46(4) of Directive (EU) 2015/849, and in particular in relation to the\nimplementation of policies, controls and procedures to mitigate and manage effectively the risks\nof ML/TF as referred to in Article 8 of that Directive, should include at least:\na) ensuring that the AML/CFT policies, procedures and internal control measures are adequate\nand proportionate, taking into account the characteristics of the credit or financial institution\nand the ML/TF risks to which it is exposed;\nb) carrying out with the management body the assessment of whether it would be appropriate to\nappoint a separate AML/CFT compliance officer at management level, as referred in section\n4.2.2.;\nc) supporting the management body in assessing the need for a dedicated AML/CFT unit to assist\nthe AML/CFT compliance officer in carrying out his/her functions, taking into account the scale\nand complexity of the credit or financial institution’s operations and exposure to the ML/TF\nrisks. Staff within this unit should possess the necessary expertise, skills and knowledge to assist\nthe AML/CFT compliance officer, who should be involved in the recruitment process;\nd) ensuring that there is periodical reporting to the management body on the activities carried\nout by the AML/CFT compliance officer and that the management body is provided with\nsufficiently comprehensive and timely information and data on ML/TF risks and AML/CFT\ncompliance, which is necessary to allow the management body to carry out the role and\nfunctions entrusted to it. Such information should also cover the credit or financial institution’s\nengagements with the national competent authority and communications with the FIU,\nwithout prejudice to the confidentiality of STRs, and any ML/TF-related findings of the\ncompetent authority against the credit or financial institution including measures or sanctions\nimposed;\ne) informing the management body of any serious or significant AML/CFT issues and breaches and\nrecommending actions to remedy them;\nf) ensuring that the AML/CFT compliance officer (i) has direct access to all the information\nnecessary to perform his/her tasks, (ii) has sufficient human and technical resources and tools\nto be able to adequately perform the tasks assigned to them, and (iii) is well informed of the\nAML/CFT-related incidents and shortcomings identified by the internal control systems and by\nthe national and, in the case of groups, foreign supervisory authorities.",
+      "parent_section": null
+    },
+    {
+      "section_number": "23",
+      "title": "The member of the management body, or the senior manager where designated,",
+      "content": "23. The member of the management body, or the senior manager where designated,\nresponsible for AML/CFT should be the main contact point for the AML/CFT compliance officer\nwithin the management. In addition, the member of the management body, or the senior manager\nwhere designated, responsible for AML/CFT should ensure that any AML/CFT concerns that the\nAML/CFT compliance officer has are duly addressed and, where this is not possible, are duly\nconsidered by the management body in its management function or by the senior management\nwhere applicable. If the management body in its management function or senior management\nwhere applicable decide not to follow the recommendation of the AML/CFT compliance officer,\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n18\nthey should duly justify and record their decision in light of the risks and concerns raised by the\nAML/CFT compliance officer. In the case of a significant incident, the AML/CFT compliance officer\nshould have direct access to the management body in its supervisory function.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.2#2",
+      "title": "The role and responsibilities of the AML/CFT compliance officer",
+      "content": "4.2 The role and responsibilities of the AML/CFT compliance officer",
+      "parent_section": "4"
+    },
+    {
+      "section_number": "4.2.1",
+      "title": "Appointment of the AML/CFT compliance officer",
+      "content": "4.2.1 Appointment of the AML/CFT compliance officer",
+      "parent_section": "4.2"
+    },
+    {
+      "section_number": "24",
+      "title": "When deciding whether to appoint the AML/CFT compliance officer in accordance with",
+      "content": "24. When deciding whether to appoint the AML/CFT compliance officer in accordance with\nArticle 8(4) of Directive (EU) 2015/849, the management body should take into account the scale\nand complexity of the credit or financial institution’s operations and its risk exposure to ML/TF\npursuant to the criteria set out in section 4.2.2.",
+      "parent_section": null
+    },
+    {
+      "section_number": "25",
+      "title": "The AML/CFT compliance officer should be appointed at management level. He/she should",
+      "content": "25. The AML/CFT compliance officer should be appointed at management level. He/she should\nhave sufficient authority to propose, on his/her own initiative, all necessary or appropriate\nmeasures to ensure the compliance and effectiveness of the internal AML/CFT measures to the\nmanagement body in its supervisory and management function.",
+      "parent_section": null
+    },
+    {
+      "section_number": "26",
+      "title": "Where the AML/CFT compliance officer is appointed in accordance with Article 8(4) of",
+      "content": "26. Where the AML/CFT compliance officer is appointed in accordance with Article 8(4) of\nDirective (EU) 2015/849, the management body should determine whether that role will be carried\nout on a full-time basis or whether it may be carried out by an employee or an officer in addition\nto his/her existing functions within the credit or financial institution.",
+      "parent_section": null
+    },
+    {
+      "section_number": "27",
+      "title": "Where the functions of the AML/CFT compliance officer are to be entrusted to an officer",
+      "content": "27. Where the functions of the AML/CFT compliance officer are to be entrusted to an officer\nor employee who already has other duties or functions within the credit or financial institution, the\nmanagement body should identify and consider possible conflicts of interest and take the steps\nnecessary to avoid or, where this is not possible, manage these. The management body should\nensure that that person can allocate sufficient time to the functions of AML/CFT compliance officer.",
+      "parent_section": null
+    },
+    {
+      "section_number": "28",
+      "title": "The AML/CFT compliance officer should make themselves available to the competent",
+      "content": "28. The AML/CFT compliance officer should make themselves available to the competent\nauthority and the FIU upon request, and should therefore normally be contracted and work in the\ncountry in which the credit or financial institution is established.",
+      "parent_section": null
+    },
+    {
+      "section_number": "29",
+      "title": "Where commensurate with the ML/TF risk to which the credit or financial institution is",
+      "content": "29. Where commensurate with the ML/TF risk to which the credit or financial institution is\nexposed and to the extent that this is permitted under the national law, the AML/CFT compliance\nofficer may be contracted to work in another jurisdiction. In those cases the credit or financial\ninstitution should have the necessary systems and controls in place to ensure that the AML/CFT\ncompliance officer has access to all the necessary information and systems required to perform\nhis/her tasks and is available to meet the local FIU and the competent authority without delay. The\ncredit or financial institution should also be able to demonstrate to its competent authority that\nthe measures it has put in place in this regard are adequate and effective.",
+      "parent_section": null
+    },
+    {
+      "section_number": "30",
+      "title": "The AML/CFT compliance officer should be able to assign and delegate his/her tasks as set",
+      "content": "30. The AML/CFT compliance officer should be able to assign and delegate his/her tasks as set\nout in section 4.2.4. to other officers and employees acting under his/her direction and supervision,\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n19\nprovided that ultimate responsibility for the effective fulfilment of those tasks remains with the\nAML/CFT compliance officer.",
+      "parent_section": null
+    },
+    {
+      "section_number": "31",
+      "title": "The AML/CFT compliance officer should be part of the second line of defence and, as such,",
+      "content": "31. The AML/CFT compliance officer should be part of the second line of defence and, as such,\npart of an independent function, and the following conditions should be met:\na) The AML/CFT compliance officer should be independent from the business lines or units he/she\ncontrols and he/she cannot be subordinate to a person who has responsibility for managing\nany of those business lines or units.\nb) The credit or financial institution has put in place internal procedures to ensure that the\nAML/CFT compliance officer has at all times unrestricted and direct access to all information\nthat is necessary to the performance of his/her function. The decision on which information\nhe/she needs to access in this regard should be the AML/CFT compliance officer’s alone.\nc) In the case of a significant incident, the AML/CFT compliance officer should be able to report\nand have direct access to the management body in its supervisory function or to the senior\nmanagement where no management body is in place.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.2.2",
+      "title": "Proportionality criteria for the appointment of a separate AML/CFT compliance",
+      "content": "4.2.2 Proportionality criteria for the appointment of a separate AML/CFT compliance\nofficer",
+      "parent_section": "4.2"
+    },
+    {
+      "section_number": "32",
+      "title": "A credit or financial institution should appoint a separate AML/CFT compliance officer",
+      "content": "32. A credit or financial institution should appoint a separate AML/CFT compliance officer\nunless it is a sole trader or has a very limited number of employees or the reasons set out in\nparagraph 33 justify the non-appointment.",
+      "parent_section": null
+    },
+    {
+      "section_number": "33",
+      "title": "When the management body decides not to appoint a separate AML/CFT compliance",
+      "content": "33. When the management body decides not to appoint a separate AML/CFT compliance\nofficer, the reasons should be justified and documented, and explicitly refer to at least the following\ncriteria:\na) the nature of the credit or financial institution’s business and the ML/TF risks associated\ntherewith, taking into account its geographical exposure, customer base, distribution channels\nand products and services offering;\nb) the size of its operations in the jurisdiction, the number of its customers, the number and\nvolume of its transactions and the number of its full-time equivalent employees;\nc) the legal form of the credit or financial institution, including whether the credit or financial\ninstitution is part of a group.",
+      "parent_section": null
+    },
+    {
+      "section_number": "34",
+      "title": "Where a separate AML/CFT compliance officer is not appointed, the credit or financial",
+      "content": "34. Where a separate AML/CFT compliance officer is not appointed, the credit or financial\ninstitution should organise the performance of the AML/CFT compliance officer tasks (see below\nsection 4.2.4 on Tasks and role of the AML/CFT compliance officer) by either the member of the\nmanagement body as referred to in section 4.1.3 or the senior manager responsible for AML/CFT\nas referred to in section 4.1.4, or by outsourcing operational functions as mentioned in section\n4.2.6, or by a combination of the previous options.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n20",
+      "parent_section": null
+    },
+    {
+      "section_number": "35",
+      "title": "When the AML/CFT compliance officer acts for two or more entities within the group or is",
+      "content": "35. When the AML/CFT compliance officer acts for two or more entities within the group or is\ncharged with other tasks, the credit or financial institution should ensure that these multiple\nappointments still allow the AML/CFT compliance officer to effectively perform his/her functions.\nThe AML/CFT compliance officer should operate for different entities only if the entities are part of\nthe same group. However, due to the specific nature of the collective investment undertakings\nsector\n17\n, the AML/CFT compliance officer could service several funds.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.2.3",
+      "title": "Suitability, skills and expertise",
+      "content": "4.2.3 Suitability, skills and expertise",
+      "parent_section": "4.2"
+    },
+    {
+      "section_number": "36",
+      "title": "In relation to employee screening referred to in Article 8(4) (a) of Directive (EU) 2015/849,",
+      "content": "36. In relation to employee screening referred to in Article 8(4) (a) of Directive (EU) 2015/849,\ncredit or financial institutions should, prior to the appointment, assess whether the AML/CFT\ncompliance officer possesses:\na) the reputation, honesty and integrity necessary to perform his/her function;\nb) the appropriate AML/CFT skills and expertise, including knowledge of the applicable legal and\nregulatory AML/CFT framework, and the implementation of AML/CFT policies, controls and\nprocedures;\nc) sufficient knowledge and understanding of the ML/TF risks associated with the business model\nof the credit or financial institution to perform his/her function effectively;\nd) relevant experience regarding the identification, assessment and management of the ML/TF\nrisks; and\ne) sufficient time and seniority to perform his/her functions effectively, independently and\nautonomously.",
+      "parent_section": null
+    },
+    {
+      "section_number": "37",
+      "title": "The credit or financial institutions should ensure that the AML/CFT compliance function",
+      "content": "37. The credit or financial institutions should ensure that the AML/CFT compliance function\noperates on an ongoing basis as part of its overall business continuity management. It should cater\nfor the possibility of having the AML/CFT compliance officer discontinue his/her functions and the\navailability of a delegate with appropriate skills and expertise to take over the functions of the\nAML/CFT compliance officer in the event that he/she is absent for a period of time or the integrity\nof the AML/CFT compliance officer is called into question.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.2.4",
+      "title": "Tasks and role of the AML/CFT compliance officer",
+      "content": "4.2.4 Tasks and role of the AML/CFT compliance officer",
+      "parent_section": "4.2"
+    },
+    {
+      "section_number": "38",
+      "title": "The role and responsibilities of the AML/CFT compliance officer should be clearly defined",
+      "content": "38. The role and responsibilities of the AML/CFT compliance officer should be clearly defined\nand documented.\na. Development of a risk assessment framework\n17\nA collective investment undertaking or CIU means a UCITS as defined in Article 1(2) of Directive 2009/65/EC of the\nEuropean Parliament and of the Council of 13 July 2009 on the coordination of laws, regulations and administrative\nprovisions relating to undertakings for collective investment in transferable securities (UCITS) or an AIF as defined in\nArticle 4(1)(a) of Directive 2011/61/EU.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n21",
+      "parent_section": null
+    },
+    {
+      "section_number": "39",
+      "title": "In relation to the identification and assessment of risk referred to Article 8(1) of Directive",
+      "content": "39. In relation to the identification and assessment of risk referred to Article 8(1) of Directive\n(EU) 2015/849, the AML/CFT compliance officer should develop and maintain an ML/TF risk\nassessment framework for business-wide and individual ML/TF risk assessments in line with the\nEBA guidelines on ML/TF risk factors\n18\n.",
+      "parent_section": null
+    },
+    {
+      "section_number": "40",
+      "title": "The AML/CFT compliance officer should report the results of the business-wide and",
+      "content": "40. The AML/CFT compliance officer should report the results of the business-wide and\nindividual ML/TF risk assessment to the management body, via the member of the management\nbody, or to the senior manager responsible for AML/CFT, or directly, if he/she deems it necessary.\nThe AML/CFT compliance officer should propose to the management body the measures to take to\nmitigate those risks. The launch of a new product or service or significant changes to existing ones,\nthe development of a new market or the undertaking of new activities should not be initiated until\nadequate resources to understand and manage the associated risks are available and effectively\nimplemented.\nb. Development of policies and procedures",
+      "parent_section": null
+    },
+    {
+      "section_number": "41",
+      "title": "The AML/CFT compliance officer should ensure that adequate policies and procedures are",
+      "content": "41. The AML/CFT compliance officer should ensure that adequate policies and procedures are\nput in place, kept up to date and implemented effectively on an ongoing basis. The policies and\nprocedures should be commensurate with the ML/TF risks that the credit or financial institution\nhas identified. The AML/CFT compliance officer should at least:\na) set out the AML/CFT policies and procedures to be adopted by the credit or financial institution,\nas well as the controls and systems to be implemented under Article 8(4) of Directive (EU)\n2015/849;\nb) ensure that AML/CFT policies and procedures are implemented effectively by the credit or\nfinancial institution as explained under section d on Monitoring compliance;\nc) ensure that AML/CFT policies and procedures are reviewed regularly and amended or updated\nwhere necessary;\nd) propose how to address any changes in legal or regulatory requirements or in ML/TF risks as\nwell as how to best address deficiencies or shortcomings identified through monitoring or\nsupervisory activities.",
+      "parent_section": null
+    },
+    {
+      "section_number": "42",
+      "title": "The policies, controls and procedures referred to in Article 8(4) of Directive (EU) 2015/849",
+      "content": "42. The policies, controls and procedures referred to in Article 8(4) of Directive (EU) 2015/849\nshould at least include the following:\na) the business-wide and individual ML/TF risk assessment methodology;\n18\nEBA revised guidelines on ML/TF risk factors: EBA/GL/2021/02\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n22\nb) customer due diligence including that provided by the EBA revised guidelines on ML/TF risk\nfactors\n19\n, and a customer acceptance process as explained below in section c on Customers, in\nparticular for high-risk customers;\nc) internal reporting (analysis of unusual transactions) and the submission of STRs to the FIU;\nd) record keeping; and\ne) provisions for monitoring AML/CFT compliance as in section d on Monitoring compliance.\nc. Customers, including high-risk customers",
+      "parent_section": null
+    },
+    {
+      "section_number": "43",
+      "title": "The AML/CFT compliance officer should be consulted before a final decision is taken by",
+      "content": "43. The AML/CFT compliance officer should be consulted before a final decision is taken by\nsenior management on onboarding new high-risk customers or maintaining business relationships\nwith high-risk customers in line with the risk-based internal AML/CFT policies of the credit or\nfinancial institution, and in particular in situations where the senior management’s approval is\nexplicitly required under Directive (EU) 2015/849. If senior management decides not to follow the\nadvice of the AML/CFT compliance officer, it should duly record its decision and address how it\nproposes to mitigate the risks raised by the AML/CFT compliance officer.\nd. Monitoring compliance",
+      "parent_section": null
+    },
+    {
+      "section_number": "44",
+      "title": "As a second line of defence, the AML/CFT compliance officer should be responsible for",
+      "content": "44. As a second line of defence, the AML/CFT compliance officer should be responsible for\nmonitoring whether the measures, policies, controls and procedures implemented by the credit or\nfinancial institution comply with the credit or financial institution’s AML/CFT obligations. The\nAML/CFT compliance officer should also oversee the effective application of AML/CFT controls\napplied by business lines and internal units (first line of defence).",
+      "parent_section": null
+    },
+    {
+      "section_number": "45",
+      "title": "The AML/CFT compliance officer should ensure that the AML/CFT framework is updated",
+      "content": "45. The AML/CFT compliance officer should ensure that the AML/CFT framework is updated\nwhere necessary, and in any case when deficiencies are detected, new risks emerge or the legal or\nregulatory framework has changed.",
+      "parent_section": null
+    },
+    {
+      "section_number": "46",
+      "title": "The AML/CFT compliance officer should recommend to the management body corrective",
+      "content": "46. The AML/CFT compliance officer should recommend to the management body corrective\nmeasures to be taken to address identified weaknesses in the credit or financial institution’s\nAML/CTF framework, including weaknesses identified by competent authorities or by internal or\nexternal auditors.\ne. Reporting to the management body",
+      "parent_section": null
+    },
+    {
+      "section_number": "47",
+      "title": "The AML/CFT compliance officer should advise the management body on measures to be",
+      "content": "47. The AML/CFT compliance officer should advise the management body on measures to be\ntaken to ensure compliance with applicable laws, rules, regulations and standards, and should\n19\nGuidelines on customer due diligence and the factors credit and financial institutions should consider when assessing\nthe money laundering and terrorist financing risk associated with individual business relationships and occasional\ntransactions (‘Guidelines on ML/TF risk factors’) under Articles 17 and 18(4) of Directive (EU) 2015/849: EBA/GL/2021/02\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n23\nprovide his/her assessment of the possible impact of any changes in the legal or regulatory\nenvironment on the credit or financial institution’s activities and compliance framework.",
+      "parent_section": null
+    },
+    {
+      "section_number": "48",
+      "title": "The AML/CFT compliance officer should bring to the attention of the member of the",
+      "content": "48. The AML/CFT compliance officer should bring to the attention of the member of the\nmanagement body or the senior manager responsible for AML/CFT:\na) the areas where the operation of AML/CFT controls should be implemented or improved;\nb) the appropriate improvements suggested in relation to point (a) above;\nc) a progress report of any significant remedial programmes, at least once a year as part of the\nactivity report referred to in paragraph 50 and on an ad hoc basis or periodically, depending on\nthe improvements, to provide information about the level of exposure to the ML/TF risks, and\nthe measures taken or recommended to reduce and effectively manage these risks;\nd) whether the human and technical resources allocated to the AML/CFT compliance function are\ninsufficient and should be reinforced.",
+      "parent_section": null
+    },
+    {
+      "section_number": "49",
+      "title": "The credit or financial institution needs to stand ready to share a copy of the activity report",
+      "content": "49. The credit or financial institution needs to stand ready to share a copy of the activity report\nreferred to in paragraph 50 with the competent authority.",
+      "parent_section": null
+    },
+    {
+      "section_number": "50",
+      "title": "The AML/CFT compliance officer should produce an activity report on at least an annual",
+      "content": "50. The AML/CFT compliance officer should produce an activity report on at least an annual\nbasis. The activity report should be proportionate to the scale and nature of the activities of the\ncredit or financial institution. The activity report may, where appropriate, be based on information\nalready sent to the national competent authorities in the form of other reports. The activity report\nshould contain at least the following information:",
+      "parent_section": null
+    },
+    {
+      "section_number": "1#5",
+      "title": "On the ML/TF risk assessment:",
+      "content": "1) On the ML/TF risk assessment:\na) a summary of the main findings of the business-wide ML/TF risk assessment as referred to in\nArticle 8 of Directive (EU) 2015/849, where such an update has been performed in the past\nyear, and a confirmation of whether it was required by the competent authority to be\nsubmitted for the reporting year;\n20\nb) a description of any changes related to the method used by the credit or financial institution to\nassess the individual customer risk profile, highlighting how such change is aligned to the credit\nor financial institution’s business-wide ML/TF risk assessment;\nc) the classification of customers by risk category, including the number of customer files by risk\ncategory for whom CDD reviews and updates are outstanding;\nd) information and statistical data on:\ni) the number of unusual transactions detected;\nii) the number of unusual transactions analysed;\n20\nPlease refer to the EBA guidelines on ML/TF risk factors on conducting risk assessments (EBA/GL/2021/02)\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n24\niii) the number of reports of suspicious transactions or activity to the FIU\n(distinguished by country of operations);\niv) the number of customer relationships ceased by the credit or financial\ninstitution due to AML/CFT concerns;\nv) the number of requests for information received from the FIU, courts\nand law enforcement agencies.",
+      "parent_section": null
+    },
+    {
+      "section_number": "2#5",
+      "title": "On resources:",
+      "content": "2) On resources:\ne) a brief description of the AML/CFT organisation structure and, where appropriate, of any\nsignificant changes made in the past year and of the underlying reasoning;\nf) a brief description of the human and technical resources allocated to the AML/CFT compliance\nfunction by the credit or financial institution;\ng) where applicable, the list of AML/CFT processes outsourced with a description of the oversight\nperformed by the credit or financial institution on those activities.",
+      "parent_section": null
+    },
+    {
+      "section_number": "3#5",
+      "title": "On policies and procedures:",
+      "content": "3) On policies and procedures:\nh) a summary of important measures taken and procedures adopted during the year, including a\nbrief description of the recommendations, problems, shortcomings and irregularities identified\nin the year of the reporting;\ni) a description of the compliance monitoring actions undertaken to assess application of the\ncredit or financial institution’s AML/CFT policies, controls and procedures by the credit or\nfinancial institution’s employees, agents, distributors and service providers, as well as the\nadequacy of any monitoring tools employed by the credit or financial institution for AML/CFT\npurposes;\nj) a description of the AML/CFT training activities completed, and of the training plan for next\nyear;\nk) a plan of activities of the AML/CFT compliance officer function for the subsequent year;\nl) findings of internal and external audits relevant to AML/CFT and any progress made by the\ncredit or financial institution to address these findings;\nm) supervisory activities, including communications with the credit or financial institution, carried\nout by the competent authority, reports submitted, breaches identified and sanctions imposed\ntogether with how the credit or financial institution is undertaking to remedy the breaches\nidentified and the stage at which the remedial action is, without prejudice to any other\nperiodical report that may be required in the case of supervisory activity or remedial action.\nf. Reporting of suspicious transactions\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n25",
+      "parent_section": null
+    },
+    {
+      "section_number": "51",
+      "title": "In relation to the AML/CFT compliance officer’s obligation under Article 33(2) of Directive",
+      "content": "51. In relation to the AML/CFT compliance officer’s obligation under Article 33(2) of Directive\n(EU) 2015/849 to transmit information referred to in paragraph (1) of that Article, he/she should\nmake sure that other members of staff whose assistance is sought with the discharge of aspects of\nthis function have the skills, knowledge and suitability to assist with that task. Due consideration\nshould be given to the sensitivity and confidentiality of information that may be disclosed and the\nnon-disclosure obligations the credit or financial institution has to adhere to.",
+      "parent_section": null
+    },
+    {
+      "section_number": "52",
+      "title": "When the AML/CFT compliance officer transmits information to the FIU in accordance with",
+      "content": "52. When the AML/CFT compliance officer transmits information to the FIU in accordance with\nArticle 33(2) of Directive (EU) 2015/849, he/she should ensure that the information is transmitted\nin a format and through means which comply with any guidelines issued by the national FIU, in an\neffective manner. As part of his/her role under that provision, the AML/CFT compliance officer\nshould:\na) understand the functioning and design of the transaction monitoring system, including\nscenarios covered according to the ML/TF risks posed to the credit or financial institution and\ninternal procedures to handle alerts;\nb) receive reports from the credit or financial institution’s employees, agents or distributors, or\nreports generated otherwise by the credit or financial institution’s systems, of knowledge or\nsuspicion of ML/TF, or that a person may have been, is or may be connected with ML/TF;\nc) ensure that these reports are considered promptly so as to determine whether there is\nknowledge or suspicion that funds are proceeds of criminal activity including ML/TF, or whether\na person may have been, is or may be connected with ML/TF; the AML/CFT compliance officer\nshould also determine, document and implement a prioritisation process for the internal\nreports received so that internal reports concerning especially high-risk situations are treated\nwith the necessary urgency;\nd) while assessing the reports received, keep a record of all evaluations carried out as well as any\nfeedback received from the FIU subsequently to improve the detection of future suspicious\ntransactions;\ne) ensure that knowledge or suspicion of ML/TF or of a person’s connection with ML/TF are\npromptly reported to the FIU, submitting with the report such facts, events or information and\ndocumentation as necessary to substantiate the suspicion or instances of reasonable grounds\nto suspect ML/TF;\nf) ensure a prompt and exhaustive response to any request for information made by the FIU; and\ng) consider regularly the reasons why alerts of unusual activity or transactions were not escalated\nas internal reports so as to determine whether there are any issues that need to be addressed\nto ensure effective detection of suspicious activity or transactions.",
+      "parent_section": null
+    },
+    {
+      "section_number": "53",
+      "title": "The AML/CFT compliance officer should ensure that the credit or financial institution’s",
+      "content": "53. The AML/CFT compliance officer should ensure that the credit or financial institution’s\ninternal controls will enable it to comply with any guidance provided by the FIU.",
+      "parent_section": null
+    },
+    {
+      "section_number": "54",
+      "title": "Credit or financial institutions should draw the attention of their managers and employees",
+      "content": "54. Credit or financial institutions should draw the attention of their managers and employees\nto the obligation to comply strictly with the prohibition on informing the customer or third parties\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n26\nthat an ML/TF analysis is ongoing or may be started and to limit access to this information to the\npersons who need it for the performance of their functions. While there is a non-disclosure\nobligation applicable within the credit or financial institution, the AML/CFT compliance officer\nshould still consider carefully to whom information on either any reports submitted to the FIU or\nany request for information received from the FIU is provided within the credit or financial\ninstitution. The reporting procedure should be confidential and the identity of the persons involved\nin the preparation and forwarding of the report should be protected by privacy policy.\ng. Training and awareness",
+      "parent_section": null
+    },
+    {
+      "section_number": "55",
+      "title": "In accordance with the obligation under Article 46(1) of Directive (EU) 2015/849 and as",
+      "content": "55. In accordance with the obligation under Article 46(1) of Directive (EU) 2015/849 and as\nspecified in the EBA revised guidelines on ML/TF risk factors\n21\n, the AML/CFT compliance officer\nshould duly inform staff about the ML/TF risks to which the credit or financial institution is exposed\nincluding ML/TF methods, trends and typologies, as well as of the risk-based approach\nimplemented by the credit or financial institution to mitigate these risks. This information may take\nvarious forms, such as company letters, the intranet, meetings.",
+      "parent_section": null
+    },
+    {
+      "section_number": "56",
+      "title": "The AML/CFT compliance officer should oversee the preparation and implementation of",
+      "content": "56. The AML/CFT compliance officer should oversee the preparation and implementation of\nan ongoing AML/CFT training programme. In cooperation with the human resources department\nof the credit or financial institution, an annual plan of training and education of staff should be\ndocumented and be referred to in the activity report to the management body as per paragraph\n50.",
+      "parent_section": null
+    },
+    {
+      "section_number": "57",
+      "title": "The AML/CFT compliance officer should ensure that the internal reporting procedures",
+      "content": "57. The AML/CFT compliance officer should ensure that the internal reporting procedures\nadopted by the credit or financial institution are brought to the attention of all staff.",
+      "parent_section": null
+    },
+    {
+      "section_number": "58",
+      "title": "In addition to general education, for the purposes of Article 46(1) of Directive (EU)",
+      "content": "58. In addition to general education, for the purposes of Article 46(1) of Directive (EU)\n2015/849 the AML/CFT compliance officer should assess the specific training needs within the\ncredit or financial institution and ensure that adequate theoretical and practical training is provided\nto the persons exposed to different level of ML/FT risks, such as:\na) persons working in the compliance function under the responsibility of the AML/CFT\ncompliance officer;\nb) persons in contact with customers or tasked with carrying out their transactions (employees,\nagents and distributors);\nc) persons responsible for developing procedures or internal tools applicable to activities that may\nbe sensitive to ML/TF risk.",
+      "parent_section": null
+    },
+    {
+      "section_number": "59",
+      "title": "The content of the specific training programmes delivered to persons with different levels",
+      "content": "59. The content of the specific training programmes delivered to persons with different levels\nof exposure to ML/TF risks should be adjusted on a risk-sensitive basis as described in the EBA\nrevised guidelines on ML/TF risk factors\n22\n.\n21\nGuideline 6: Training of EBA revised guidelines on ML/TF risk factors: EBA/GL/2021/02\n22\nGuideline 6: Training of EBA revised guidelines on ML/TF risk factors: EBA/GL/2021/02\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n27",
+      "parent_section": null
+    },
+    {
+      "section_number": "60",
+      "title": "The AML/CFT compliance officer should determine indicators of assessment to check the",
+      "content": "60. The AML/CFT compliance officer should determine indicators of assessment to check the\neffectiveness of training provided.",
+      "parent_section": null
+    },
+    {
+      "section_number": "61",
+      "title": "Where the credit or financial institution adopts a training and awareness-raising",
+      "content": "61. Where the credit or financial institution adopts a training and awareness-raising\nprogramme developed abroad, e.g. by its registered office or parent company, the AML/CFT\ncompliance officer should ensure that this programme is adapted to the legal and regulatory rules\napplicable at national level, as well as with respect to ML/TF typologies and specific activities of the\ncredit or financial institution.",
+      "parent_section": null
+    },
+    {
+      "section_number": "62",
+      "title": "Where certain training activities are outsourced to a service provider, the AML/CFT",
+      "content": "62. Where certain training activities are outsourced to a service provider, the AML/CFT\ncompliance officer should ensure (i) that the service provider has the required AML/CFT knowledge\nto guarantee the quality of the training to be provided, (ii) that the management conditions of the\noutsourcing are set and respected, and (iii) that the content of this training is adapted to the specific\nfeatures of the credit or financial institution concerned.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.2.5",
+      "title": "Relationship between the AML/CFT compliance function and other functions",
+      "content": "4.2.5 Relationship between the AML/CFT compliance function and other functions",
+      "parent_section": "4.2"
+    },
+    {
+      "section_number": "63",
+      "title": "Both the compliance function and the independent AML/CFT compliance function should",
+      "content": "63. Both the compliance function and the independent AML/CFT compliance function should\nbe located in the second line of defence of the credit and financial institutions.",
+      "parent_section": null
+    },
+    {
+      "section_number": "64",
+      "title": "Where the AML/CFT compliance function is different from the general compliance function,",
+      "content": "64. Where the AML/CFT compliance function is different from the general compliance function,\nin addition to the provisions of ESAs guidelines on internal governance\n23\non a transparent and\ndocumented decision-making process and clear allocation of responsibilities and authority within\nits internal control framework, credit or financial institutions should meet the provisions set out in\nthis section.",
+      "parent_section": null
+    },
+    {
+      "section_number": "65",
+      "title": "The independent audit function referred to in Article 8(4)(b) of Directive (EU) 2015/849",
+      "content": "65. The independent audit function referred to in Article 8(4)(b) of Directive (EU) 2015/849\nshould not be combined with the AML/CFT compliance function.",
+      "parent_section": null
+    },
+    {
+      "section_number": "66",
+      "title": "The risk management function, to the extent that the credit or financial institution has a",
+      "content": "66. The risk management function, to the extent that the credit or financial institution has a\nrisk management function, and, where established, the risk committee, should have access to\nrelevant information and data necessary to perform their role, including information and data from\nrelevant corporate and internal control functions, such as AML/CFT compliance.",
+      "parent_section": null
+    },
+    {
+      "section_number": "67",
+      "title": "A good cooperation to exchange information should take place between the head of risk",
+      "content": "67. A good cooperation to exchange information should take place between the head of risk\nmanagement and the AML/CFT compliance officer. The AML/CFT compliance officer should\ncooperate with the risk function for the purpose of setting AML/CFT methodologies coherent with\nthe risk management strategy of the credit or financial institution.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.2.6",
+      "title": "Outsourcing of operational functions of the AML/CFT compliance officer",
+      "content": "4.2.6 Outsourcing of operational functions of the AML/CFT compliance officer\n23\nEBA guidelines on internal governance under Directive 2013/36/EU: EBA/GL/2021/05; ESMA guidelines on certain\naspects of the MiFID II compliance function requirements: ESMA35-36-1946; EIOPA guidelines on system of governance:\nEIOPA-BoS-14/253 EN\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n28",
+      "parent_section": "4.2"
+    },
+    {
+      "section_number": "68",
+      "title": "In addition to the ESAs guidelines on outsourcing",
+      "content": "68. In addition to the ESAs guidelines on outsourcing\n24\n, as applicable, and where the\noutsourcing of operational functions of the AML/CFT compliance officer is permitted under national\nlaw, credit or financial institutions should have regard to the following key principles:\na. The ultimate responsibility for compliance with legal and regulatory obligations, whether or not\nspecific functions are outsourced, lies with the credit or financial institution.\nb. The rights and obligations of the credit or financial institution and the service provider should\nbe clearly allocated and set out in a written agreement.\nc. The credit or financial institution relying on an outsourcing arrangement should remain\naccountable to monitor and oversee the quality of the service provided.\nd. Intra-group outsourcing should be subject to the same regulatory framework as outsourcing to\nservice providers outside the group\n25\n.\ne. The outsourcing of functions cannot result in the delegation of the management body’s\nresponsibilities. Strategic decisions in relation to AML/CFT should not be outsourced. These\ndecisions include, in particular:\ni. the approval of the business-wide ML/TF risk assessment;\nii. the decision on the internal organisation of the AML/CFT framework of the credit and\nfinancial institution;\niii. the adoption of internal AML/CFT policies and procedures;\niv. the approval of the methodology used to determine the ML/TF risk presented by a given\nbusiness relationship and the assignment of the risk profile;\nv. the approval of the criteria to be used by the credit or financial institution to detect\nsuspicious or unusual transactions for its ongoing monitoring and/or reporting\npurposes.\nCredit and financial institutions remain ultimately responsible for the decision to report\nsuspicious transactions to the FIU, including in situations where the identification and\nreporting of suspicious transactions is outsourced.",
+      "parent_section": null
+    },
+    {
+      "section_number": "69",
+      "title": "Credit and financial institutions should follow the outsourcing process, as set out in the",
+      "content": "69. Credit and financial institutions should follow the outsourcing process, as set out in the\nEBA’s guidelines on outsourcing arrangements, when outsourcing operational tasks of the AML/CFT\ncompliance officer function to a service provider. This includes the identification and assessment\nof relevant risks of the outsourcing arrangement, the justification of the decision to outsource in\nlight of the objectives pursued (whether it aims to ensure an optimal allocation of AML/CFT\nresources throughout the group or on the basis of the proportionality criteria), undertaking due\ndiligence on the prospective service provider, and the contractualisation of the outsourcing\nagreement.\n24\nEBA guidelines on outsourcing arrangements: EBA/GL/2019/02; EIOPA guidelines on outsourcing to cloud service\nproviders: EIOPA-BoS-20-002; ESMA guidelines on outsourcing to cloud service providers: ESMA50-157-2403\n25\nPoint 27 of the Background sections of the EBA guidelines on outsourcing arrangements of 25 February 2019:\nEBA/GL/2019/02\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n29",
+      "parent_section": null
+    },
+    {
+      "section_number": "70",
+      "title": "The credit or financial institution which outsources tasks of the AML/CFT compliance",
+      "content": "70. The credit or financial institution which outsources tasks of the AML/CFT compliance\nfunction should entrust its AML/CFT compliance officer with:\ni) monitoring the service provider’s performance to ensure that the outsourcing\neffectively enables the credit or financial institution to comply with all its legal and\nregulatory AML/CFT obligations;\nii) carrying out a regular control of compliance by the service provider with the\ncommitments arising from the agreement. In accordance with the documented\nanalysis, the regular control should ensure that the AML/CFT compliance function is\nprovided with means to test and monitor regularly and occasionally compliance with\nthe obligations incumbent upon the service provider. As regards its customer’s data,\nthe AML/CFT compliance function and the competent authority should have access\nrights to the systems/databases of the service provider;\niii) reporting on the outsourcing to the management body as part of the AML/CFT\ncompliance officer’s activity report or whenever circumstances require, in particular\nso that any necessary remediation measures are implemented as soon as possible.",
+      "parent_section": null
+    },
+    {
+      "section_number": "71",
+      "title": "Where the credit or financial institution does not have any officers or employees of its",
+      "content": "71. Where the credit or financial institution does not have any officers or employees of its\nown other than a management body, it may outsource the AML/CFT compliance function to a\nservice provider. In such instances the AML/CFT compliance officer should be the AML/CFT\ncompliance officer of one of the service providers who has experience or knowledge on the type of\nactivity or transactions carried out by the credit or financial institution.",
+      "parent_section": null
+    },
+    {
+      "section_number": "72",
+      "title": "In situations whereby the credit or financial institution is making use of intra-group",
+      "content": "72. In situations whereby the credit or financial institution is making use of intra-group\noutsourcing, it should in particular take the measures necessary to identify and manage any\nconflicts of interest that could arise from such an outsourcing agreement. The parent entity of the\ngroup should:\na) ensure that an inventory of cases of intra-group AML/CFT outsourcing, in order to determine\nwhich function relates to which legal entity, is established in the concerned entities and\nregularly made available for its consultation; and\nb) ensure that intra-group outsourcing does not compromise the compliance of each subsidiary,\nbranch or other form of establishment with its AML/CFT obligations.",
+      "parent_section": null
+    },
+    {
+      "section_number": "73",
+      "title": "The outsourcing of tasks related to AML/CFT to service providers established in third",
+      "content": "73. The outsourcing of tasks related to AML/CFT to service providers established in third\ncountries should be subject to additional safeguard measures in order to ensure that the\noutsourcing does not, as a result of the location of the service provider, increase the risk of non-\ncompliance with the legal and regulatory requirements or of inefficient performance of the\noutsourced tasks, nor hinders the competent authority’s capacity to effectively exercise its\nsupervisory power with regard to the service provider.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n30",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.3#2",
+      "title": "Organisation of the AML/CFT compliance function at group level",
+      "content": "4.3 Organisation of the AML/CFT compliance function at group level",
+      "parent_section": "4"
+    },
+    {
+      "section_number": "4.3.1",
+      "title": "General provisions on the group context",
+      "content": "4.3.1 General provisions on the group context",
+      "parent_section": "4.3"
+    },
+    {
+      "section_number": "74",
+      "title": "The credit or financial institution should adapt its internal control framework to the",
+      "content": "74. The credit or financial institution should adapt its internal control framework to the\nspecificity of its business, its complexity and the associated risks, taking into account the group\ncontext.",
+      "parent_section": null
+    },
+    {
+      "section_number": "75",
+      "title": "The credit or financial institution should ensure that the parent undertaking, where it is a",
+      "content": "75. The credit or financial institution should ensure that the parent undertaking, where it is a\ncredit or financial institution, has sufficient data and information and is able to assess the group-\nwide ML/TF risk profile, in line with the EBA guidelines on ML/TF risk factors\n26\n.",
+      "parent_section": null
+    },
+    {
+      "section_number": "76",
+      "title": "Where the credit or financial institution is the parent of a group, it should ensure that each",
+      "content": "76. Where the credit or financial institution is the parent of a group, it should ensure that each\nmanagement body, business line and internal unit, including each internal control function, has the\ninformation necessary to be able to carry out its duties. In particular it should ensure exchange of\nadequate information between the business lines and the AML/CFT compliance function, and the\ncompliance function where those are different functions, at the group level and between the heads\nof the internal control functions at the group level and the management body of the credit or\nfinancial institution.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.3.2",
+      "title": "Role of the management body in respect of AML/CFT at group level",
+      "content": "4.3.2 Role of the management body in respect of AML/CFT at group level",
+      "parent_section": "4.3"
+    },
+    {
+      "section_number": "77",
+      "title": "Where the parent is a credit or financial institution and thus an obliged entity under",
+      "content": "77. Where the parent is a credit or financial institution and thus an obliged entity under\nDirective (EU) 2015/849, its management body should carry out at a minimum the following tasks:\na) in order to have a cartography of the ML/TF risks to which each group entity is exposed, ensure\nthat the group entities perform their own business-wide ML/TF risk assessments in a\ncoordinated way and based on a common methodology, yet reflecting their own specificities,\ntaking into account Article 8(1) of Directive (EU) 2015/849 and the EBA revised guidelines on\nML/TF risk factors\n27\n;\nb) when being informed, by members of the group management body or senior manager\nresponsible for AML/CFT or directly by the group AML/CFT compliance officer, of supervisory\nactivities carried out in entities of the group by a competent authority, or deficiencies identified\ntherein, ensure that remediation measures are completed by the subsidiary or branch in a\ntimely and effective manner.",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.3.3",
+      "title": "Organisational requirements at group level",
+      "content": "4.3.3 Organisational requirements at group level",
+      "parent_section": "4.3"
+    },
+    {
+      "section_number": "78",
+      "title": "When implementing group-wide policies and procedures as referred to in Article 45 of",
+      "content": "78. When implementing group-wide policies and procedures as referred to in Article 45 of\nDirective (EU) 2015/849, conflicting interests, meaning ML/TF risk-generating tasks such as the\ncommercial function, between a parent credit or financial institution, which is an obliged entity\n26\nEBA revised guidelines on ML/TF risk factors: EBA/GL/2021/02\n27\nEBA revised guidelines on ML/TF risk factors: EBA/GL/2021/02\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n31\nunder Directive (EU) 2015/849, and a subsidiary or branch, should not jeopardise the compliance\nwith AML/CFT requirements, and should be mitigated.",
+      "parent_section": null
+    },
+    {
+      "section_number": "79",
+      "title": "The parent credit or financial institution should:",
+      "content": "79. The parent credit or financial institution should:\na) designate a member of its management body or senior manager responsible for AML/CFT\namong the senior managers at the level of the parent undertaking, as well as a group AML/CFT\ncompliance officer;\nb) set up an organisational and operational coordination structure at group level with sufficient\ndecision-making power for the group AML/CFT management to make this position effective at\nmanaging and preventing ML/TF risks, in line with the proportionality principle and applicable\ndomestic legislation;\nc) approve the group's internal AML/CFT policies and procedures and ensure that these are\nconsistent with the group's structure and with the size and characteristics of the credit or\nfinancial institutions belonging to it;\nd) set up internal AML/CFT control mechanisms at group level;\ne) regularly evaluate the effectiveness of the AML/CFT policies and procedures at group level; and\nf) for a credit or financial institution that operates branches or subsidiaries domestically, or in\nanother Member State or a third country, appoint a group AML/CFT compliance officer as a\ncoordinator, for ensuring the implementation by all the entities of the group, which are\nengaged in financial activities, of the group policy and the adequate and appropriate systems\nand procedures for the effective prevention of ML/TF.",
+      "parent_section": null
+    },
+    {
+      "section_number": "80",
+      "title": "The group AML/CFT compliance officer should cooperate fully with the AML/CFT",
+      "content": "80. The group AML/CFT compliance officer should cooperate fully with the AML/CFT\ncompliance officer of each entity.",
+      "parent_section": null
+    },
+    {
+      "section_number": "81",
+      "title": "The group AML/CFT compliance officer should have at least the following tasks:",
+      "content": "81. The group AML/CFT compliance officer should have at least the following tasks:\na) coordinate the business-wide assessment of the ML/TF risks carried out at local level by entities\nof the group and organise the aggregation of their results in order to have a good understanding\nof the nature, intensity and location of the ML/TF risks to which the group as a whole is\nexposed;\nb) draft a group-wide ML/TF risk assessment. In this respect, the parent entity of the group should\ntake into account, in its ML/TF risk management system at group level, both the individual risks\nof the various entities of the group and their possible interrelations that could have a significant\nimpact on the group-wide risk exposure. In this respect, particular attention should be paid to\nthe risks to which the group’s branches or subsidiaries established in third countries are\nexposed, especially if they are of high ML/TF risk;\nc) define group-level AML/CFT standards and ensure that local, entity-level policies and\nprocedures comply with the AML/CFT legislation and regulations applicable to each entity of\nthe group individually, and are also aligned to the group standards defined;\nd) coordinate the activities of the various local AML/CFT compliance officers in the group's\noperational entities in order to ensure that they work consistently;\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n32\ne) monitor compliance of the branches and the subsidiaries located in third countries with EU\nAML/CFT provisions, in particular where requirements for the prevention of ML/TF are less\nstrict than those set out in Directive (EU) 2015/849\n28\n;\nf) set group-wide policies, procedures and measures concerning, in particular, data protection\nand sharing of information within the group for the purposes of AML/CFT, in accordance with\nthe national legal provisions;\ng) ensure that the entities of the group have adequate STRs procedures and share information\nproperly, including the information that a suspicious transaction report has been filed (with no\nprejudice to national confidentiality rules where existing).",
+      "parent_section": null
+    },
+    {
+      "section_number": "82",
+      "title": "The group AML/CFT compliance officer should produce an activity report on at least an",
+      "content": "82. The group AML/CFT compliance officer should produce an activity report on at least an\nannual basis and present it to the group management body. In addition to the points mentioned in\nparagraph 50, the group AML/CFT compliance officer’s report should contain, at least, the following\npoints from the AML/CFT compliance officers in branches and subsidiaries:\na) statistics consolidated at group level, especially on risk exposure and suspicious activities;\nb) monitoring of inherent risks that have occurred in one subsidiary or branch and across other\nsubsidiaries and branches, and analysing the impact of residual risks;\nc) supervisory reviews, internal or external audits of subsidiaries or branches of the credit or\nfinancial institution including the serious weaknesses identified in the AML/CFT policies and\nprocedures of the credit or financial institution, and the actions or recommendations for\ncorrective measures; and\nd) information on steering and oversight of subsidiaries and branches with a special focus on the\nones located in high-risk countries if applicable.",
+      "parent_section": null
+    },
+    {
+      "section_number": "83",
+      "title": "The AML/CFT compliance officer of a subsidiary or branch should have a direct reporting",
+      "content": "83. The AML/CFT compliance officer of a subsidiary or branch should have a direct reporting\nline with the group AML/CFT compliance officer.",
+      "parent_section": null
+    },
+    {
+      "section_number": "84",
+      "title": "The group should ensure that the policies and procedures entities put in place are aligned",
+      "content": "84. The group should ensure that the policies and procedures entities put in place are aligned\nwith the group’s procedures and policies to the extent permitted under applicable national law.\nBased on the proportionality criteria, credit or financial institutions should, where appropriate,\nestablish committees (including a compliance committee) of the management body in its\nsupervisory function as set out in Section 5 of the EBA revised guidelines on internal governance\n29\n.\n28\nPlease also refer to the Joint ESA Regulatory Technical Standards on the implementation of group-wide AML/CFT\npolicies in third countries of 6 December 2017: JC 2017 25\n29\nEBA revised guidelines on internal governance under Directive 2013/36/EU: EBA/GL/2021/05\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n33",
+      "parent_section": null
+    },
+    {
+      "section_number": "5#4",
+      "title": "Accompanying documents",
+      "content": "5. Accompanying documents",
+      "parent_section": null
+    },
+    {
+      "section_number": "5.1#2",
+      "title": "Cost-benefit analysis / impact assessment",
+      "content": "5.1 Cost-benefit analysis / impact assessment\nA. Introduction",
+      "parent_section": "5"
+    },
+    {
+      "section_number": "1#6",
+      "title": "In several provisions of Directive (EU) 2015/849 there are references to the existence of",
+      "content": "1. In several provisions of Directive (EU) 2015/849 there are references to the existence of\nsenior management in charge of the AML/CFT compliance function that is required to approve\nbusiness relationships or transactions involving high-risk third countries (Article 18a(1)(e) of\nDirective (EU) 2015/849), cross-border relationships with a third-country respondent institution\n(Article 19(c) of Directive (EU) 2015/849) and transactions or business relationships with politically\nexposed persons (Article 20(b)(i) of Directive (EU) 2015/849), among others. Moreover, senior\nmanagement should approve policies, controls and procedures to mitigate and manage effectively\nthe risks of money laundering and terrorist financing (Article 8(5) of Directive (EU) 2015/849).",
+      "parent_section": null
+    },
+    {
+      "section_number": "2#6",
+      "title": "More specifically, Article 8(4a) of Directive (EU) 2015/849 makes reference to the",
+      "content": "2. More specifically, Article 8(4a) of Directive (EU) 2015/849 makes reference to the\nappointment of a compliance officer at management level if appropriate and Article 46(4) of\nDirective (EU) 2015/849 requires entities to identify the member of the management body who is\nresponsible for the implementation of the laws, regulations and administrative provisions\nnecessary to comply with the Level 1 text.",
+      "parent_section": null
+    },
+    {
+      "section_number": "3#6",
+      "title": "In 2017 and 2019, the European Commission issued Reports on the assessment of the risks",
+      "content": "3. In 2017 and 2019, the European Commission issued Reports on the assessment of the risks\nof ML/TF affecting the internal market and relating to cross-border activities\n30\n(‘Supra National Risk\nAssessment’) in which it recommended that the European Supervisory Authorities (ESAs) provide\nguidelines to clarify the functions of compliance officers in financial institutions\n31\n.\nB. Policy objectives",
+      "parent_section": null
+    },
+    {
+      "section_number": "4#3",
+      "title": "The guidelines aim at ensuring that the provisions of the Level 1 text are interpreted and",
+      "content": "4. The guidelines aim at ensuring that the provisions of the Level 1 text are interpreted and\napplied consistently and effectively. To this end, the guidelines describe the responsibilities at all\nhierarchical levels of the AML/CFT compliance function. First, the roles and responsibilities of the\nmanagement body in the AML/CFT framework are set out. Second, the role of the AML/CFT\ncompliance officer is described at all phases (i.e. the expectations about the appointment, the tasks\nand the reporting to the management body).",
+      "parent_section": null
+    },
+    {
+      "section_number": "5#5",
+      "title": "The guidelines also address the organisation of the AML/CFT compliance function at group",
+      "content": "5. The guidelines also address the organisation of the AML/CFT compliance function at group\nlevel and the relationship and interactions between the AML/CFT compliance function and other\nfunctions related to the three lines of defence.\n30\nhttps://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52017DC0340\n31\nhttps://ec.europa.eu/info/sites/info/files/supranational_risk_assessment_of_the_money_laundering_and_terrorist_f\ninancing_risks_affecting_the_union.pdf\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n34\nC. Baseline scenario",
+      "parent_section": null
+    },
+    {
+      "section_number": "6#3",
+      "title": "The current EU legislative framework for credit institutions’ internal governance consists",
+      "content": "6. The current EU legislative framework for credit institutions’ internal governance consists\nmainly of Directive 2013/36/EU, the EBA guidelines on internal governance under Directive\n2013/36/EU issued in 2017, the EBA draft guidelines on internal governance under Directive\n2013/36/EU issued in 2020, the EBA guidelines on the assessment of the suitability of members of\nthe management body and key function holders, and the EBA guidelines on outsourcing. The draft\namended guidelines on internal governance under Directive 2013/36/EU include in the section\ndedicated to the compliance function the provision that credit institutions should take appropriate\naction against internal or external behaviour that could facilitate or enable fraud, ML/TF or other\nfinancial crime and breaches of discipline.",
+      "parent_section": null
+    },
+    {
+      "section_number": "7#3",
+      "title": "The impact assessment covers the application of the provisions included in the Level 1 text",
+      "content": "7. The impact assessment covers the application of the provisions included in the Level 1 text\nabout the existence of the AML/CFT compliance officer and approval processes of senior\nmanagement, and the policy options assessed during the drafting process for implementing the\nrecommendations of the Supra National Risk Assessment reports of 2017 and 2019.\nD. Options considered",
+      "parent_section": null
+    },
+    {
+      "section_number": "8#3",
+      "title": "In the process of drafting the guidelines, the ESAs considered whether to tackle the",
+      "content": "8. In the process of drafting the guidelines, the ESAs considered whether to tackle the\nrecommendation by updating EBA guidelines on internal governance or by issuing a new set of\nguidelines (approach for fulfilling the mandate). Other aspects, mainly related to the scope of the\nguidelines and the proportionality provisions, were discussed.\nApproach for fulfilling the mandate\nOption 1: Update guidelines on internal governance under Directive 2013/36/EU",
+      "parent_section": null
+    },
+    {
+      "section_number": "9#3",
+      "title": "The EBA guidelines on internal governance under Directive 2013/36/EU apply to credit",
+      "content": "9. The EBA guidelines on internal governance under Directive 2013/36/EU apply to credit\ninstitutions and investment firms as defined in point 3 of Article 4(1) of Regulation (EU) No\n575/2013 (‘CRR I’). Similarly, the guidelines are addressed to prudential supervisors, as defined in\npoint 40 of Article 4(1) of Regulation (EU) No 575/2013 as amended by Regulation (EU) 2019/876.",
+      "parent_section": null
+    },
+    {
+      "section_number": "10#2",
+      "title": "This option is aligned with CRR I but the scope of application of Directive (EU) 2015/849 is",
+      "content": "10. This option is aligned with CRR I but the scope of application of Directive (EU) 2015/849 is\nlarger and would not be effective to address both the mandate and the effective compliance with\nthe Directive (EU) 2015/849 provisions.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n35\nOption 2: Draft a new set of guidelines",
+      "parent_section": null
+    },
+    {
+      "section_number": "11#2",
+      "title": "Under this option, the scope of application is larger, as it will ensure the applicability of the",
+      "content": "11. Under this option, the scope of application is larger, as it will ensure the applicability of the\nguidelines not only to credit institutions and investment firms, but also to financial sector operators\nas defined in Article 4(1a) of Regulation (EU) No 1093/2010, which are credit and financial\ninstitutions as defined in Article 3(1) and 3(2) of Directive (EU) 2015/849. Moreover, the guidelines\nare also applicable to competent authorities as defined in Article 4(2) (iii) of Regulation (EU) No\n1093/2010.",
+      "parent_section": null
+    },
+    {
+      "section_number": "12#3",
+      "title": "This option is more aligned with the recommendation from the Commission specified in",
+      "content": "12. This option is more aligned with the recommendation from the Commission specified in\nthe Supra National Risk Assessment reports of 2017 and 2019, which applies to financial institutions\nand not only to credit institutions.",
+      "parent_section": null
+    },
+    {
+      "section_number": "13#3",
+      "title": "Option 2 is the preferred option.",
+      "content": "13. Option 2 is the preferred option.\nScope of the guidelines\nOption 1: Provide guidelines on all aspects of the AML/CFT compliance function",
+      "parent_section": null
+    },
+    {
+      "section_number": "14#2",
+      "title": "Under this option, guidelines will be provided in relation to all aspects of the AML/CFT",
+      "content": "14. Under this option, guidelines will be provided in relation to all aspects of the AML/CFT\ncompliance function, including the role of the management body and the member of the\nmanagement body or senior manager responsible for AML/CFT, as well as the organisation of the\nAML/CFT compliance function at group level. This option might appear to be more efficient for the\naddressees, as all the guidelines related to the AML/CFT compliance function would be accessible\nin a single document. Moreover, one single document ensures that financial sector operators\ncomply with the Level 1 text, addresses the shortcomings identified in the Joint Opinion on ML/TF\nrisks affecting the EU financial sector and fulfils the Commission’s recommendation included in the\nSupra National Risk Assessment reports. Thus, it provides additional clarity to financial sector\noperators while maintaining the costs of implementation constant, as the costs of implementing a\nsingle set of guidelines and separate sets of guidelines would be the same.\nOption 2: Provide guidelines only on the role of the AML/CFT compliance officer",
+      "parent_section": null
+    },
+    {
+      "section_number": "15#2",
+      "title": "This option would focus only on the aspects related to the AML/CFT compliance officer,",
+      "content": "15. This option would focus only on the aspects related to the AML/CFT compliance officer,\nwithout considering the role of the management body and the member of the management body\nor senior manager responsible for AML/CFT. This option is sufficient to address the\nrecommendation of the Supra National Risk Assessment reports of 2017 and 2019. However, the\nEBA’s guidelines should also achieve a consistent application of relevant provisions in the Level 1\ntext, which include several references to approval processes from senior management in charge of\nAML/CFT. Moreover, the 2017 Joint Opinion of the three ESAs pointed out that the most common\nbreaches relating to inadequate controls were those about the identification and verification of\nfinancial sector operators’ customers, weaknesses in the internal controls and overall AML/CFT\npolicies and procedures and customer risk assessments.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n36",
+      "parent_section": null
+    },
+    {
+      "section_number": "16#2",
+      "title": "Thus, Option 2 would be more focused in addressing the Commission recommendation to",
+      "content": "16. Thus, Option 2 would be more focused in addressing the Commission recommendation to\ndraft guidelines on the functions of AML/CFT compliance officers, but it would be insufficient to\nstrengthen financial sector operators’ compliance with the Level 1 text and tackle the shortcomings\nidentified in the Joint Opinion.",
+      "parent_section": null
+    },
+    {
+      "section_number": "17#2",
+      "title": "Option 1 is the preferred option.",
+      "content": "17. Option 1 is the preferred option.\nProportionality\nOption 1: Neutral approach",
+      "parent_section": null
+    },
+    {
+      "section_number": "18#2",
+      "title": "Under this option, guidelines regarding the AML/CFT compliance function in financial",
+      "content": "18. Under this option, guidelines regarding the AML/CFT compliance function in financial\nsector operators would be drafted in general terms, without considering specific situations of those\nfinancial sector operators with limited ML/TF risk or less complex business relationships and\ntransactions.\nOption 2: Provision of sufficient guidance, in line with Directive (EU) 2015/849, for the application\nof the proportionality principle",
+      "parent_section": null
+    },
+    {
+      "section_number": "19#2",
+      "title": "This option would include sufficient guidance to ensure that the guidelines are",
+      "content": "19. This option would include sufficient guidance to ensure that the guidelines are\nimplemented in a proportionate manner, commensurate with the level of ML/TF risk, the size or\nthe business model of the financial sector operator. Thus, Guideline 1 includes the first\nproportionality provision by prescribing the appointment of a senior manager responsible for\nAML/CFT where no management body is in place. Guideline 1 ensures as well that the AML/CFT\npolicies, procedures and internal control measures are adequate and proportionate to the\ncharacteristics and the ML/TF risks. Proportionality is present in Article 8(4a) of Directive (EU)\n2015/849 by envisaging, with regard to the size and nature of the business, the appointment of a\nseparate AML/CFT compliance officer at management level. Therefore, in compliance with the\nLevel 1 text, Guideline 2 exempts financial sector operators from the appointment of a separate\nAML/CFT compliance officer when the ML/TF risk is limited. However, the choice of the financial\nsector operators of not appointing a separate AML/CFT compliance officer does not exempt them\nfrom complying with AML/CFT obligations. Thus, the financial sector operators should allocate the\nrelated tasks to the senior manager already responsible of AML/CFT or by outsourcing certain tasks.",
+      "parent_section": null
+    },
+    {
+      "section_number": "20#2",
+      "title": "This option will ensure full alignment with the Level 1 text and with other guidelines to",
+      "content": "20. This option will ensure full alignment with the Level 1 text and with other guidelines to\nwhich these guidelines are referenced, such as the EBA guidelines on internal governance, which\napply the proportionality principle in line with Article 74(2) of Directive 2013/36/EU.",
+      "parent_section": null
+    },
+    {
+      "section_number": "21#2",
+      "title": "Option 2 is the preferred option.",
+      "content": "21. Option 2 is the preferred option.\nE. Cost-benefit analysis",
+      "parent_section": null
+    },
+    {
+      "section_number": "22#2",
+      "title": "The implementation of the guidelines entails costs and benefits for both financial sector",
+      "content": "22. The implementation of the guidelines entails costs and benefits for both financial sector\noperators and competent authorities.",
+      "parent_section": null
+    },
+    {
+      "section_number": "23#2",
+      "title": "Regarding financial sector operators, the benefits of additional guidance on the AML/CFT",
+      "content": "23. Regarding financial sector operators, the benefits of additional guidance on the AML/CFT\ncompliance function will increase their robustness and reduce their vulnerability towards ML/TF\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n37\nrisks, both as a group and on an individual level because, in a similar way to EBA guidelines on\ninternal governance, the guidelines are applicable to both the parent entity and the subsidiaries.\nThus, the parent entity can assess the group-wide risk profile. Moreover, the guidelines strengthen\nthe level playing field, as the guidelines are not applicable only to credit institutions but also to\nother types of financial sector operators, as defined in Article 4(1a) of Regulation (EU) No\n1093/2010. Financial sector operators will also benefit from the certainty introduced by the\nguidelines about the hierarchical structure of the AML/CFT compliance function, the responsibility\nfor the appointment of the AML/CFT compliance officer, the tasks of and the subsequent reporting\nby the AML/CFT compliance officer to the management body, the content of the activity report that\nshould be prepared by the AML/CFT compliance officer, the responsibility about customer\nacceptance policies and the reporting to the FIU of suspicious transactions, among other things. In\nsum, the guidelines would strengthen internal governance in relation to AML/CFT requirements\nand mitigate the level of ML/TF risk faced by the financial sector operators.",
+      "parent_section": null
+    },
+    {
+      "section_number": "24#2",
+      "title": "In relation to the costs faced by financial sector operators, the one-off costs are limited as",
+      "content": "24. In relation to the costs faced by financial sector operators, the one-off costs are limited as\nfinancial sector operators already had to be compliant with the provisions included in Directive (EU)\n2015/849 related to the existence of senior management in charge of AML/CFT issues and the\nobligation to have policies, controls and procedures to mitigate and manage effectively the risks of\nML/TF (Article 8 of Directive (EU) 2015/849), among other things. Instead, one-off costs are related\nto the distribution of duties between the management body, the management body or senior\nmanager responsible for ML/TF issues and the AML/CFT compliance officer. Other one-off costs are\nthe provision of adequate human and material resources to the AML/CFT compliance officer in\norder to enable effective execution of his/her duties and the preparation of AML/CFT training if\nnecessary. The costs faced by financial sector operators are proportionate to their size, their\nbusiness activities, the complexity of their transactions and level of ML/TF risk, as some financial\nsector operators are exempted from the appointment of a separate AML/CFT compliance officer if\nit is not deemed necessary. If that is the case, they should distribute the functions among already\nexisting roles related to AML/CFT compliance within the financial sector operator.",
+      "parent_section": null
+    },
+    {
+      "section_number": "25#2",
+      "title": "Regarding competent authorities, the benefits are related to the implementation in the EU",
+      "content": "25. Regarding competent authorities, the benefits are related to the implementation in the EU\nof a harmonised hierarchical structure of the AML/CFT compliance function, particularly beneficial\nwhen performing supervisory duties. Thus, competent authorities will account with greater clarity\nfor the tasks, the responsibilities for the preparation of the policies and procedures and reporting\nprocesses (the AML/CFT compliance officer should report to the management body via the member\nof the management body). Moreover, the guidelines envisage the preparation of an activity report\nby the AML/CFT compliance officer that can serve the competent authority in the assessment of\nthe actions taken by the financial sector operators during the exercise. The one-off costs faced by\ncompetent authorities are expected to come from the review of the implementation of the\nguidelines in the first supervisory year of application while the subsequent costs are expected to\ncome from the review of the activity report of the AML/CFT compliance officer and ensuring that it\ncontains all the sections required by the guidelines.\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n38",
+      "parent_section": null
+    },
+    {
+      "section_number": "5.2#2",
+      "title": "Overview of questions for consultation",
+      "content": "5.2 Overview of questions for consultation",
+      "parent_section": "5"
+    },
+    {
+      "section_number": "1#7",
+      "title": "Do you have any comments on the section ‘Subject matter, scope and definitions’?",
+      "content": "1. Do you have any comments on the section ‘Subject matter, scope and definitions’?",
+      "parent_section": null
+    },
+    {
+      "section_number": "2#7",
+      "title": "Do you have any comments on Guideline 4.1 ‘Role and responsibilities of the management",
+      "content": "2. Do you have any comments on Guideline 4.1 ‘Role and responsibilities of the management\nbody in the AML/CFT framework and of the senior manager responsible for AML/CFT’?",
+      "parent_section": null
+    },
+    {
+      "section_number": "3#7",
+      "title": "Do you have any comments on Guideline 4.2 ‘Role and responsibilities of the AML/CFT",
+      "content": "3. Do you have any comments on Guideline 4.2 ‘Role and responsibilities of the AML/CFT\ncompliance officer’?",
+      "parent_section": null
+    },
+    {
+      "section_number": "4#4",
+      "title": "Do you have any comments on Guideline 4.3 ‘Organisation of the AML/CFT compliance",
+      "content": "4. Do you have any comments on Guideline 4.3 ‘Organisation of the AML/CFT compliance\nfunction at group level’?",
+      "parent_section": null
+    },
+    {
+      "section_number": "5#6",
+      "title": "Do you have any comments on Guideline 4.4 ‘Review of the AML/CFT compliance function",
+      "content": "5. Do you have any comments on Guideline 4.4 ‘Review of the AML/CFT compliance function\nby competent authorities’?\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n39",
+      "parent_section": null
+    },
+    {
+      "section_number": "5.3#2",
+      "title": "Views of the Banking Stakeholder Group (BSG)",
+      "content": "5.3 Views of the Banking Stakeholder Group (BSG)\nOn 29 July, the EBA issued a consultation on draft guidelines on policies and procedures in relation\nto compliance management and the role and responsibilities of the AML/CFT compliance officer.\nThe proposed guidelines are new and are intended to complement existing guidelines e.g. the EBA\nguidelines on internal governance. The rationale for issuing new guidelines is the EBA’s assessment\nthat the requirements set out in Directive (EU) 2015/849 have been implemented unevenly across\ndifferent sectors and Member States, and that they are not always applied effectively.\nThe BSG welcomes the opportunity to comment on the draft guidelines.\nGENERAL REMARKS\nThe BSG underlines the importance of ensuring that it is clear for both competent authorities and\nregulated firms how these guidelines relate to and can be implemented coherently alongside other\nguidelines on internal governance and control functions. One way to do this would be to extend\nexisting guidelines instead of creating an additional layer. Another would be to give examples of\nhow the different guidelines interact in practice. Without this clarity, it is more difficult for financial\ninstitutions to adhere to the guidelines.\nThe BSG stresses that the guidelines need to cater for the different corporate governance structures\nthat exist in the Member States. In some countries, financial institutions have a one-layer\nmanagement structure. In others, e.g. in the Nordics, financial institutions have a two-layer\nmanagement structure often with a Board of Directors and an executive management team\nresponsible for running the business. Implementing the draft guidelines could create difficulties for\nthe two-layer management structures as it would be difficult e.g. to appoint a member of the Board\nof Directors to the function of member of the management body responsible for AML/CFT. It would\nbe helpful if the EBA could clarify expectations of how the guidelines would work in practice in the\ncommon models of corporate governance.\nAdditionally, the BSG highlights that there is a lot of focus on the responsibilities for risk identification,\nbut not a lot of focus on the implementation of controls that align resource to risk and focus on\neffective management of risk. We consider that this point should come out more clearly to\ncomplement the approach proposed in the EBA’s draft guidelines on a risk-based approach to AML\nsupervision.\nThe BSG believes that the proposed guidelines are quite detailed and prescriptive e.g. regarding the\nlist of information that should be included in reports (GL 4.2), but there is a lack of detail on how the\nAML risk management framework should work. The BSG is of the view that approaching AML\nprocesses in a task-oriented way should be avoided and that it would be preferable to adopt a more\nstrategic and risk-led view setting up clear guidelines/orientations on the outcomes that should be\nachieved, in particular in relation to governance arrangements that should be in place at group level.\nFurthermore, a too prescriptive approach could set a precedent for other areas, leading to a more\ncomplex and cumbersome rulebook for financial institutions that may not actually be effective in all\nsituations in delivering good AML outcomes.\nWe find the use of the term ‘compliance’ in the draft guidelines unclear. This difficulty is compounded\nbecause the term ‘compliance’ is often used to refer specifically to the second line of defence. The\nset-up in different financial institutions can differ and some tasks that are proposed as tasks of the\nAML/CFT compliance officer are in some financial institutions performed by the first line of defence,\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n40\nwhile others might be at least partly performed by internal audit as part of the third line of defence.\nThe BSG considers that the draft guidelines do not sufficiently reflect upon the differentiation of\nduties between the first, second and third lines of defence and this could lead to weaknesses in the\nframework. An example is in section D ‘Monitoring compliance’ in paragraphs 45-48: how would\nthis fit with an internal audit function? The draft guidelines are also not fully clear about how the\nrelationship between the general compliance function and the AML/CFT compliance function should\nbe. Should the general compliance function have an overarching role and also monitor AML/CFT\ncompliance? Or are these two parallel, completely separate compliance streams?\nWe consider that it would be helpful to reference the need for the management body and the\nAML/CFT compliance officer to take into account the interaction between AML and other regulatory\nresponsibilities, particularly fair treatment of customer responsibilities, and ensure that the overall\napproach is coherent.\nThe present guidelines will in future need to be aligned with the recently proposed AML regulation,\nin particular Article 9 ‘Compliance Functions’.\nCOMMENTS ON THE SECTION ‘SUBJECT MATTER, SCOPE AND DEFINITIONS’\nScope of application\nThe scope of application should be more granular, for instance it should be clear what ‘all existing\nmanagement body structures’ means for the purpose of falling within the scope of the guidelines.\nThe BSG considers that clarity should be given, specially where a financial services operator is part\nof a group, as to the type of management body structures (e.g. from a sole director to a board of\ndirectors or from dual management structures to unitary management structures) that are\nconsidered to be in the scope of application, and, on the other hand, which (if any) might be\nconsidered to be excluded (e.g. management bodies of branches, considering that these do not have\nlegal personality). It is not clear for example whether a branch that has a management body\nstructure should duplicate the appointments at board level (of the branch) or whether the AML/CTF\ncompliance officer of the branch should coordinate/report directly to the group AML/CTF\ncompliance officer, who reports directly to the member of the management body of the parent\ncompany responsible for AML/CFT.\nDefinitions\nTo interpret the guidelines correctly, consideration should be given to including the following\ndefinitions while allowing for the difference in corporate governance structures described above:\n• member of the management body responsible for AML/CFT;\n• senior manager in charge of AML/CFT;\n• AML/CFT compliance officer;\n• group AML/CFT compliance officer;\n• member of the group management body or senior manager responsible for AML/CFT;\n• organisational and operational coordination structure at group level with sufficient\ndecision-making power for the group AML/CFT management.\nAlternatively, it would be beneficial to provide some clear examples and best practices as to how\nthese persons should fit in the organisation, at least in the most common corporate governance\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n41\nstructures currently operating in the EU.\nInteraction with other guidelines\nGiven that these guidelines complement, but do not replace, very relevant guidelines issued by the\nEuropean Supervisory Authorities on wider governance arrangements and suitability checks, specific\ncross-references should be provided to be clear as to how they interplay with the current guidelines\non the role of the AML/CFT compliance officer following a single rulebook style.\nCOMMENTS ON GUIDELINE 4.1 ‘ROLE AND RESPONSIBILITIES OF THE\nMANAGEMENT BODY IN THE AML/CFT FRAMEWORK AND OF THE SENIOR\nMANAGER RESPONSIBLE FORAML/CFT’\nRegarding section 4.1, the BSG considers that the guidelines need to cater for two-layer\nmanagement structures that exist in the corporate governance structure in e.g. the Nordics. It is\nessential to clarify whether the management body in which a member shall be appointed with\nresponsibility for AML/CFT can be interpreted as the management leadership team and not the\nBoard of Directors.\nLikewise, one-tier management structures where the management body is conceived as one unique\nand inseparable body through which all functions are performed collectively would require specific\nmention in the EBA guidelines, related to the fact that the individual allocation of responsibilities to\nthe management body can be only implemented if they are appropriately delegated to members of\nthe senior management.\nAdditionally, it would be helpful to state more explicitly that the key responsibility of the\nmanagement body is to assure itself about the effectiveness of controls in place.\nIn relation to the EBA´s finding (reported in its 2019/2020 AML/CFT review of competent authorities’\napproaches to the AML/CFT supervision of banks) that AML/CFT supervisors in some Member\nStates did not interact with financial institutions’ senior management because there was no legal or\nregulatory requirement in those Member States to appoint an AML/CFT compliance officer at a level\nthat was sufficiently senior to report to the financial institution’s senior management body, no\norientation is given as to how to address this important issue in the interests of supervisory\nconvergence. Therefore, we consider that more clarity should be given as to what person (if any),\nand at what level (e.g. management level, the AML/CFT compliance officer or the group AML/CFT\ncompliance officer), should be the person appointed/registered with the competent authority and\nfor what purposes (reporting, contact point, etc.).\nOne aspect that remains important and is linked to the previous point is to clearly identify who in the\norganisation is ultimately responsible for the implementation of the laws, regulations and\nadministrative provisions necessary to comply with Directive (EU) 2015/849, in particular when the\nfinancial operator is part of a group. In our opinion, the management body should bear this\nresponsibility, but guidelines are needed in this respect, to explain that the responsibility sits in fact\nwith them and not with the AML/CFT compliance officer (e.g. paragraph 29 of the guidelines might\ncreate confusion regarding this point).\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n42\nCOMMENTS ON GUIDELINE 4.2 ‘ROLE AND RESPONSIBILITIES OF THE\nAML/CFT COMPLIANCE OFFICER’\nOn section 4.2.4 ‘Role and responsibilities of the AML/CFT compliance officer’, the BSG notes that\nthe tasks as drafted in section 4.2.4, e.g. developing ML/TF risk assessments, preparing policies and\nassessing training needs, could be performed by the first line of defence. In the BSG’s view, it should\nbe possible for a financial institution to set up their internal working methods, fully respecting the\nimportant task of the second line of defence (what the BSG would refer to as the ‘compliance’\nfunction). Thus, the guidelines would need to allow for more flexibility in this respect.\nRegarding the reporting to the management body, the BSG agrees as to the importance of such\nreporting and finds the list of information to be included in the activity report highly useful. However,\nthe current drafting of the guideline is very detailed and prescriptive. This approach risks creating a\ntick-the-box approach to compliance. It should be possible for financial institutions and the respective\nmanagement bodies to arrange their internal reporting more freely and in a way that is\ncommensurate with their risk as long as the institution fulfils the requirements to fully understand\nand manage the ML/TF risks they are subject to. Moreover, as mentioned in the section above, some\nof the reporting may be performed by the first line of defence as described depending on the\norganisational set-up of the financial institution.\nOn 4.2.4 c) concerning customers including high-risk customers, the BSG takes the view that CDD\npolicies and procedures could be prepared by the first line of defence although review and sign-off\nby the AML compliance function would be important. Moreover, while it is important to have clear\ndecision-making policies and procedures for onboarding high-risk customers in line with the risk\nappetite of the financial institutions at a sufficiently high level in senior management, a requirement\nto have the AML/CFT compliance officer exercise an advisory role before a final decision is taken by\nsenior management on onboarding each new high-risk customer could create an unnecessarily\ncomplex decision-making process, particularly in large financial institutions. Consideration should be\ngiven to ways of ensuring that this requirement can be implemented effectively in institutions of\ndifferent sizes and complexity.\nAs mentioned before, there is a lot of focus on the responsibilities for risk identification, but not a lot\nof focus on the implementation of controls that align resource to risk and focus on effective\nmanagement of risk. As an example, the BSG suggests adding into the description of compliance\nofficer responsibilities in paras 43-44 a responsibility to ensure that simplified customer due\ndiligence is used for lower-risk customer groups, as well as enhanced due diligence where\nappropriate. This would ensure a proportionate approach and avoid harming access to financial\nservices and financial inclusion through ‘over-compliance’.\nThe AML/CFT compliance officer should be provided with a ‘name’ or specific ‘designation’ (e.g. as\nthe MLRO in the UK) in order to clearly differentiate this person from the member of the\nmanagement body or the senior manager responsible for AML/CFT or from the compliance officer\nwhen the AML/CFT compliance officer is a different person. Otherwise, it might not be clear who is\nwho and responsibilities might be blurred.\nCOMMENTS ON GUIDELINE 4.3 ‘ORGANISATION OF THE AML/CFT\nCOMPLIANCE FUNCTION AT GROUP LEVEL’\nOn paragraph 4.3.3, the BSG reiterates the comment that the management body and the\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n43\nrequirement to designate a member of the group management body or senior manager responsible\nfor the AML/CFT compliance function needs to cater for those financial institutions that have two-\nlayer corporate governance structures and that the management body does not mean the Board of\nDirectors.\nRegarding the tasks and reporting of the group AML/CFT compliance officer, the guidelines should\nbe amended to cater for the different organisational set-ups of financial institutions, where some\nmay have divided certain tasks between the first, second and third line of defence.\nAs mentioned before, clear examples of good and bad practices built on supervisory experience\nshould help financial services operators to identify how the governance arrangements and\norganisational requirements should work in practice (in terms of coordination, reporting, etc.) and\nwhat outcomes are expected from them.\nFinally, it might be useful to understand how these guidelines interplay with the forthcoming EBA\nguidelines on cooperation and information exchange between prudential supervisors, AML/CFT\nsupervisors and financial intelligence units.\nCOMMENTS ON GUIDELINE 4.4 ‘REVIEW OF THE AML/CFT COMPLIANCE\nFUNCTION BY COMPETENT AUTHORITIES’\nThe BSG believes that the content of this section is too narrow. While the suitability of the individual\nAML/CFT compliance officer is important, it is insufficient to provide a view of the effectiveness of\nthe AML compliance function. The BSG is of the view that the AML/CFT compliance officer’s ability\nto deliver effective function will also depend significantly on support received from the management\nbody and resource allocated as much as individual competence.\nFurthermore, it would be useful to have some examples of good and bad practices identified in the\npast when reviewing the conditions relating to integrity, expertise and knowledge of the legal and\nregulatory AML/CFT framework that the AML/CFT compliance officer or the group AML/CFT\ncompliance officer should meet.\nDETAILED POINTS\n• Page 22, para 28: ‘local’ to whom? Does this refer to the place where the regulated firm is\nestablished or the location of the AML compliance officer? Para 30: ‘independent’ reporting line –\nindependent of whom? Do we mean ‘direct’, ‘unmediated’?\n• Page 37, para 82: need to mention the ‘AML risk profile’ of the regulated firm too. Para 83: add\n‘and vice versa’.\n• Page 38, para 84: c) and d) need to emphasise the importance of ‘effectiveness’, not just\n‘consistency’.\n• Para 86: ‘direct reporting line for communication’… what does this mean? Again, is it a direct\nline of communication (we agree that this is important, but not the same as a reporting line).\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n44",
+      "parent_section": "5"
+    },
+    {
+      "section_number": "5.4#2",
+      "title": "Feedback on the public consultation and on the opinion of the",
+      "content": "5.4 Feedback on the public consultation and on the opinion of the\nBSG\nThe EBA publicly consulted on the draft proposal.\nThe consultation period lasted for three months and ended on 2 November 2021. Thirty-six\nresponses were received. Twenty-nine non-confidential submissions were published on the EBA\nwebsite.\nThis paper presents a summary of the key points and other comments arising from the consultation,\nthe analysis and discussion triggered by these comments and the actions taken to address them if\nnecessary.\nIn some cases several respondents made similar comments or the same respondent repeated their\ncomments in the response to different questions. In such cases, the comments and EBA analysis\nare included in the section of this paper where the EBA considers them most appropriate.\nChanges to the draft guidelines have been incorporated as a result of the responses received during\nthe public consultation.\nSummary of key issues and the EBA’s response\nRespondents to the public consultation welcomed the guidelines. They considered that such\nguidance addressed to credit or financial institutions and their competent authorities is critical to\nachieving consistency across Member States, thereby strengthening AML/CFT defences.\nWhere respondents raised concerns on the draft guidelines, these related to the following key\nissues:",
+      "parent_section": "5"
+    },
+    {
+      "section_number": "1#8",
+      "title": "The legal basis of the draft guidelines and alignment with the European Commission’s AML",
+      "content": "1. The legal basis of the draft guidelines and alignment with the European Commission’s AML\npackage under consultation: Several respondents questioned whether and how the draft\nguidelines would be aligned to provisions in the European Commission’s AML package, which\nwas published on 20 July 2021 and is currently being negotiated. In particular, Article 9 of the\ndraft EU Regulation on AML/CFT will provide for the appointment of a ‘compliance manager’\nas well as a ‘compliance officer’.\nThe AML package is not yet in force and cannot therefore provide a legal basis for EBA\nguidelines. Furthermore, the AML package is still being negotiated and provisions may\ntherefore change. For this reason, the EBA decided that the final guidelines will not anticipate\nfuture developments and instead remain aligned with the current legal framework and, in\nparticular, provisions of Directive (EU) 2015/849.",
+      "parent_section": null
+    },
+    {
+      "section_number": "2#8",
+      "title": "The extent to which financial institutions with different governance models can comply with",
+      "content": "2. The extent to which financial institutions with different governance models can comply with\nthese guidelines: Several respondents indicated that there is a variety of different financial\ninstitutions, in size, importance and internal governance models, which will comply with these\nFINAL REPORT AND GUIDELINES ON THE ROLE OF THE AML/CFT COMPLIANCE OFFICER\n45\nguidelines. The draft guidelines therefore need to take into consideration that corporate\ngovernance models of financial institutions differ, sometimes significantly, between Member\nStates. The draft guidelines will need to cater for all of these models.\nThe EBA, in consultation with the EBA’s internal governance experts, concluded that the draft\nguidelines should not advocate for any specific governance structure or organisational set-up\nof financial institutions. The EBA updated the guidelines to make this point clear.",
+      "parent_section": null
+    },
+    {
+      "section_number": "3#8",
+      "title": "Drafting style, length and level of detail provided by the guidelines: Most respondents",
+      "content": "3. Drafting style, length and level of detail provided by the guidelines: Most respondents\nconsidered that the draft guidelines were too prescriptive. In their view, the level of detail\nprovided risked leading to a tick-box approach by credit and financial institutions, rather than\na risk-based approach. They also considered that very detailed guidelines would set a precedent\nfor other areas of the EBA’s work, leading to a complex and lengthy rulebook for financial\ninstitutions. Lastly, several respondents considered that the level of operational details on the\nroles and responsibilities of the AML compliance officer was not proportionate to his/her level\nof hierarchy in the financial institution.\nThe EBA took note of those concerns and reviewed and amended the guidelines on that basis.\nLastly, as announced in the consultation paper, the initial section 4.4. Review of the AML/CFT\ncompliance function by competent authorities was removed from these guidelines and was\nincorporated in the revised Risk-based Supervision Guidelines (EBA/GL/2021/16), published on 16\nDecember 2021. Responses received on this specific section were taken on board when finalising\nEBA/GL/2021/16.\n46\nSummary of responses to the consultation and the EBA’s analysis\nFeedback on responses to Question 1: Do you have any comments on the section ‘Subject matter, scope and definitions’?\nGuideline Summary of responses received EBA analysis Amendments to the\nproposal\nSection ‘Subject\nmatter, scope\nand definitions’\nRespondents asked to replace the term ‘financial sector\noperator’ throughout the guidelines with ‘credit and financial\ninstitution’ in line with the terms used in Directive (EU) 2015/849\nand with the EBA guidelines on ML/TF risk factors.\nThis change has been accepted. The final guidelines will refer to\n‘credit and financial institutions’, and references will be adjusted\naccordingly throughout the document.\nChanged all reference from\n‘financial sector operator’ to\n‘credit and financial\ninstitution’.\nSection ‘Subject\nmatter, scope\nand definitions’,\nparagraph 6\nSome respondents requested clarifications as to whether the\nguidelines would apply to branches of financial institutions\nwhich, by definition, do not have a legal personality.\nThe guidelines apply to all credit or financial institutions which are\nobliged entities under Directive (EU) 2015/849.\nNone\nSection ‘Subject\nmatter, scope\nand definitions’,\nparagraph 7\nTwo respondents requested adding clarifying language which\nwould explain that the guidelines apply to the extent that they\ndo not contradict with national legislation.\nThe guidelines aim to achieve harmonisation on the EU level. All\ninstitutions and all their subsidiaries have to comply with the\napplicable Union and national legal requirements without this fact\nbeing stated in guidelines.\nThis being said, a sentence has been added to the section ‘Subject\nmatter, scope and definitions’.\nChange inserted in paragraph\n7 referring to ‘in accordance\nwith national law’ in order to\nrespond to these comments.\nSection ‘Subject\nmatter, scope\nand definitions’,\nparagraph 6\nSeveral respondents, including the BSG, pointed out that the\nguidelines need to take into consideration the fact that corporate\ngovernance models of credit or financial institutions differ,\nsometimes significantly, between Member States. The guidelines\nwill need to cater for all of these models.\nThe guidelines should not advocate for any specific governance\nstructure or organisational set-up of financial institutions. Specific\nlanguage has been inserted under paragraph 6 of the guidelines in\nline with the EBA’s guidelines on internal governance, as adopted\non 2 July 2021.\nChanges inserted in paragraph\n6 (in line with EBA revised\nguidelines on internal\ngovernance) respond to these\ncomments.\nSection ‘Subject\nmatter, scope\nand definitions’,\nparagraph 9\nSeveral respondents suggested adding additional definitions to\nthe guidance, including the ‘AML/CFT compliance officer’ and\n‘senior management’. In addition, two respondents requested\namending the definition of ‘management body’.\nDefinitions included in Directive (EU) 2015/849 apply to the terms\nused in the guidelines (such as credit institutions, financial\ninstitutions, senior management). In addition, the definition of the\n‘management body’ was inspired by Directive 2013/36/EU (CRD\nIV), as also referred to in the EBA’s guidelines on internal\ngovernance.\nNone\n47\nFinally, no definition was added under this section on the AML/CFT\ncompliance officer because this is the subject matter of these\nguidelines.\nFeedback on responses to Question 2: Do you have any comments on Guideline 4.1. ‘Role and responsibilities of the management body in the\nAML/CFT framework and of the senior manager responsible for AML/CFT’?\nGuideline Summary of responses received EBA analysis Amendments to the\nproposal\nGuideline 4.1.1.\n‘Approval of the\npolicies, controls\nand procedures’\nFive respondents questioned why the guidelines refer to the\napproval of policies, controls and procedures by the\n‘management body’ instead of the ‘senior manager’ which would\nbe coherent with the language of Directive (EU) 2015/849.\nDirective (EU) 2015/849, under its Article 8(5), requires entities to\n‘obtain approval from their senior management for the policies,\ncontrols and procedures that they put in place and to monitor and\nenhance the measures taken, where appropriate.’\nThere was no consensus to refer to the ‘management body’\n(instead of ‘senior management’) in the guidelines for such\napproval. In order to avoid a pure repetition of Directive (EU)\n2015/849 language the whole section was subsequently deleted\nfrom the final version of the guidelines.\nDeletion of the initial section",
+      "parent_section": null
+    },
+    {
+      "section_number": "4.1.1#2",
+      "title": "‘Approval of the policies,",
+      "content": "4.1.1. ‘Approval of the policies,\ncontrols and procedures’\nGuideline 4.1.2.\n‘Role of the\nmanagement\nbody in its\nsupervisory\nfunction’,\nparagraph 13.\nOne respondent indicated that the management body in its\nsupervisory function is not responsible for setting nor approving\nan adequate and effective internal governance and internal\ncontrol framework to ensure compliance with AML/CFT\nrequirements. Its function is to ensure and assess the\neffectiveness of such a framework.\nCRD Article 88 requires ‘[Member States to ensure] that the\nmanagement body defines, oversees and is accountable for the\nimplementation of the governance arrangements that ensure\neffective and prudent management of an institution.’ On that basis,\nagreement with the suggestion.\nChange introduced in\nparagraph 13.\nGuideline 4.1.2.\n‘Role of the\nmanagement\nbody in its\nsupervisory\nfunction’,\nparagraph 11.\nSome respondents questioned how the management body\nwould be able to ‘collectively possess adequate knowledge, skills’\nin general, and such collective knowledge ‘to understand the\nML/TF risks’ in particular given the specificities of the AML/CFT\nfield.\nCollective knowledge is foreseen under CRD and further specified\nin the joint ESMA and EBA fit and proper guidelines. The collective\nknowledge means that the management body should have\ncollectively the knowledge and skills to understand the AML-CFT\nframework. It does not mean that each individual member of the\nmanagement body should be an expert in all subject areas such as\nAML/CFT.\nNone\n48\nGuideline 4.1.2\n(impact on\nguideline 4.2.4\ntoo)\nOne respondent systematically disagreed with allocation of the\nresponsibility of the management body to ‘implement’ AML/CFT\nrelated policies given that they consider this to be a very\noperational task. They propose replacing it with the responsibility\nto ‘oversee the adequacy and efficiency of the internal\ngovernance and control framework to ensure compliance with\nAML/CFT requirements’.\nThe management body, in its management function, is responsible\nfor ensuring implementation of the AML/CFT policies and\nprocedures. The day-to-day, operational implementation of such\npolicies lies with the AML/CFT compliance officer, where\nappointed.\nChanges introduced in\nparagraphs 12, 13, 16 and 41.\nGuideline 4.1.3 Some respondents challenged that the appointment of a\nmember of the management body responsible for AML/CTF is\nnot mandatory, especially if it is not required by national law.\nThey argued that the ‘proportionality’ criteria should apply to\nthis appointment.\nThere needs to be an appointment of a member of the\nmanagement body, or, in the case of the absence of a management\nbody, at a senior management level, who will be responsible for\nAML/CFT. The person would be the main contact in the financial\ninstitutions vis-à-vis the national competent authority.\nNone\nGuideline 4.1.3 Some respondents suggested, in relation to the member of the\nmanagement body referred to in section 4.1.3 or, where\napplicable, the senior manager referred to in section 4.1.4, that\nthe requirement, under paragraph 14 a), indicating that this\nperson should ‘have adequate knowledge, skills and experience\nregarding the identification, assessment and management of the\nML/TF risks’ should be eased and replaced by ‘has adequate\nknowledge regarding the ML/TF risks’.\nThe requirement of ‘knowledge, skills and experience’ is aligned to\nthe joint ESMA and EBA guidelines on the assessment of the\nsuitability of members of the management body and key function\nholders under Directive 2013/36/EU and Directive 2014/65/EU\n(EBA/GL/2021/06). Therefore, consistency should be ensured.\nNone\nGuideline 4.1.2,\n16 a) and\nparagraph 20\nOne respondent proposed to stress, throughout the guidelines,\nthat the AML/CFT compliance officer should be allocated not only\nadequate resources, but equally his/her authority within the\nbusiness e.g. access to staff and information.\nThe reference to ‘authority’ has been inserted throughout the\nguidelines.\nChanges introduced to insert\nthe word ‘authority’ in\nparagraphs 16, 19, 20 and 25.\nGuideline 4.1.2,\nparagraph 16 b)\nAt least three respondents indicated that the ‘implementation’\nof policies is not the responsibility of the management body in\nits management function, which rather bears the responsibility\nfor ‘the adequacy and effectiveness of the internal AML/CFT\npolicies and procedures’.\nThe implementation of AML/CFT policies is the responsibility of the\nmanagement body in its management function while the\nmanagement body in its supervisory function is in charge of\noverseeing and monitoring management decision-making and\nactions and providing effective oversight of the management body\nin its management function in line with the EBA’s guidelines on\ninternal governance. See also interconnected comment under\nsection 4.1.1 above.\nEditorial changes were\nintroduced to paragraph 16 to\nreinforce the EBA’s views.\n49\n32\nFinal Report on guidelines on internal governance under Directive 2013/36/EU, accessible here:\nhttps://www.eba.europa.eu/sites/default/documents/files/document_library/Publications/Guidelines/2021/1016721/Final%20report%20on%20Guidelines%20on%20internal%20governa\nnce%20under%20CRD.pdf\nGuideline 4.1.2,\nparagraph 16 c)\nOne respondent questioned whether the management body\nshould approve the AML/CFT compliance officer’s annual activity\nreport, or should ‘be informed /acknowledge receipt’ in relation\nto it. These respondents indicated that requiring ‘approval’ may\ninterfere in the independence of the AML/CFT compliance\nofficer.\nThe ‘approval’ of the AML/CFT compliance officer’s report would\ninclude the possibility of ‘rejecting’ the report, which could\nundermine the AML/CFT compliance officer’s independence. The\nEBA accepts the point raised. However, the mere ‘acknowledgment\nof the receipt’ of such a report would not be sufficient, it should be\ngiven consideration by the management body.\nChange from ‘approval’ to\n‘review’ the activity report\nGuideline 4.1.2,\nparagraph 16 e)\nA couple of respondents indicated that the EBA guidelines on\noutsourcing arrangements do not require that the management\nbody approve individual service providers. As these respondents\npointed out, the EBA outsourcing guidelines referred to provide\nthat the management body should approve, regularly review and\nupdate a written outsourcing policy and ensure its\nimplementation.\nThis section has been clarified. Change made in 16 e) by\ndeleting the requirement of\nthe management body to\n‘approve the service\nprovider’.\nGuideline 4.1.3,\nparagraph 17\nSome respondents argued that in certain governance models (i.e.\none-tier systems) whereby the management body is conceived\nas one, inseparable collegial body, it is not feasible to appoint one\nsingle person as responsible for AML/CFT.\nThe EBA notes that the same argument was already put forward\nduring the public consultation on the revision of the EBA’s\nguidelines on internal governance, published in July 2021\n32\n. In that\ncontext, it had already been clarified that appointing one person as\nAML/CFT responsible is operationally feasible and this is without\nprejudice to the responsibility of the management body as a\ncollegial body.\nNone\nGuideline 4.1.3,\nparagraph 17\nSeveral respondents challenged that in financial institutions with\none-tier governance systems the designated member of the\nmanagement body in its management function responsible for\nAML/CFT will be the CEO himself/herself. Therefore, in such\ncases, the CEO would not possess the required experience and\nskill regarding AML/CFT and therefore expectations described\nunder paragraph 17 are unrealistic.\nThe guidelines are applicable to one-tier governance systems. If the\nmanagement body in its management function is composed only\nof the CEO, the CEO should be the person appointed under section\n4.1.3.\nParagraph 17 has been slightly\nreworded to clarify\nexpectations.\nFeedback on responses to Question 3: Do you have any comments on Guideline 4.2. ‘Role and responsibilities of the AML/CFT compliance officer’?\n50\nGuideline Summary of responses received EBA analysis Amendments to the\nproposal\nGuideline 4.2,\nparagraph 24\nSome respondents indicated that the guidelines should focus on\nthe AML/CTF compliance function specifying its tasks and\nresponsibilities and establishing that an AML/CTF compliance\nofficer responsible for the function shall be appointed.\nConsequently, these respondents suggested referring,\nsystematically, to the ‘AML/CTF compliance function’ instead of\nthe ‘AML/CTF compliance officer’. They believed this would also\nbe consistent with the forthcoming draft EU AML/CFT regulation,\nwhich is part of the European Commission’s AML/CFT package,\nstill under negotiations as of May 2022.\nThe guidelines are based on Directive (EU) 2015/849 and therefore\nshould be aligned to Directive (EU) 2015/849 language. See also\nsection 5.4. of the Final report for further clarification.\nNone\nGuideline 4.2,\nparagraph 28\nLots of respondents reacted to the mention that the AML/CFT\ncompliance officer should ‘normally be located and work in the\ncountry in which the credit or financial institution is established’.\nThese respondents, who request introducing more flexibility in\nthis specific guideline, made reference to 1. the specific\nCOVID19-context (which has brought a more generalised manner\nof working from home – as opposed to working in physical\noffices) but also to 2. the potential outsourcing arrangements\nthat may be in place for the financial institution which would not\nnecessarily require physical presence of the service provider in\nthe same country as the credit or financial institution.\nThe intention of this paragraph is not to prescribe where the\nAML/CFT compliance officer should be living but note that certain\nnational legislation may require, for instance, that the compliance\nofficer in charge of filing STRs be located in the same country as the\nfinancial institution. Also, the majority of the national regulators\nrequire that such a compliance officer, whose name is reported to\nnational competent authorities, be ‘available’ upon request from\nthe regulator and therefore should be localised in a limited\ndistance from the financial institution’s offices.\nIn addition, paragraph 28 should be read together with paragraph\n29 of the guidelines.\nChange introduced in\nparagraph 28 replacing the\nword ‘located’ to ‘contracted\nand work’.\nGuideline 4.2.2 At least two respondents questioned the meaning of the word\n‘separate’ AML/CFT compliance officer, as used throughout\nsection 4.2.2.\nThe word ‘separate’ refers to ‘different from the member of the\nmanagement body responsible for AML/CFT’ (section 4.1.3) or the\nsenior manager responsible for AML/CFT where no management\nbody is in place (section 4.1.4). Appointment of a ‘separate’\nAML/CFT compliance officer should be based on the\nproportionality criteria as set out in section 4.2.2.\nNone\nGuideline 4.2.2,\nparagraph 35\nOne respondent questioned the requirement that an AML/CFT\ncompliance officer, when acting for two or more entities as a\ncompliance officer, could work only for entities that belong to the\nsame group and proposed deleting such a restriction from the\nguidelines.\nThe EBA is of the view that if an AML/CFT compliance officer is\nfulfilling such a position in several entities at the same time, it is\nimportant that those entities belong to the same group as he/she\nwill need to carry out the work in an efficient manner; in the\ncontext of a group, the same group policy is to be applied in the\ndifferent entities. In addition, some Member States’ specific\nNone\n51\nexperience shows that such a restriction improves the quality of\nthe AML/CFT compliance offer.\nGuideline 4.2.2,\nparagraph 35\nSome respondents requested adding a definition of the collective\ninvestment funds in the guidelines.\nDefinition was added. Footnote inserted to\nparagraph 35 with the\ndefinition.\nGuideline 4.2.3,\nparagraph 36 a)\nOne respondent strongly requested the EBA to refrain from using\nthe term key function holder when referencing to the AML/CFT\ncompliance officer.\nAgreement to delete such a reference and focus paragraph 36 a)\non the fit and proper criteria, which is the key message of that\nparagraph.\nDeletion of the term ‘key\nfunction holder’ from\nparagraph 36 a)\nGuideline 4.2.4,\nparagraph 43\nSeveral respondents required clarification as to whether the\nAML/CFT compliance officer’s advisory role should be\nsystematically required for high-risk customers upon onboarding\nand reclassification, or should the AML/CFT compliance officer’s\nadvice be risk-sensitive and thus non-systematic for high-risk\ncustomers.\nIt was clarified that the AML/CFT compliance officer should be\nconsulted, as a minimum, in situations whereby Directive (EU)\n2015/849 explicitly requires the approval of a senior management:\nbusiness relationships involving high-risk countries (Art. 18a (e)), or\nwith politically exposed persons, PEPs (Art. 20 (b) i)) and new cross-\nborder correspondent relationships (Art. 19(c)). In addition, the\nAML/CFT compliance officer should be consulted in other high-risk\nsituations in line with the credit and financial institution’s risk-\nbased internal policies.\nChange introduced in\nparagraph 43.\nGuideline 4.2.4,\nparagraphs 44-\n46\nOne respondent indicated that the specific section d) on\nmonitoring compliance was not entirely aligned to the three lines\nof business model.\nThis section was clarified and further aligned to the EBA’s\nguidelines on internal governance, published on 2 July 2021.\nChanges introduced in\nparagraphs 44-46.\nGuideline 4.2.2,\nparagraph 48 c)\nOne respondent requested clarifications on what the EBA means\nby ‘remedial programme’.\n‘Remedial programme’ concerns programmes which aim to\nremedy/resolve the deficiencies identified in the functioning of the\nAML/CFT framework of the institution.\nNone\nGuideline 4.2.2,\nparagraph 50.\nA large number of respondents reacted to paragraph 50 which\nprovides a non-comprehensive list of information which should\nbe included in the activity report of the AML/CFT compliance\nofficer. Respondents indicated that this section was far too long\nand prescriptive, and thus puts a significant burden on the\nAML/CFT compliance officer. They requested simplifying it. In\naddition, it was requested to clarify that the activity report is an\nannual report.\nThis specific part of the guidelines has been significantly revised\nand shortened.\nChanges introduced in\nparagraph 50 and clarified\nthat it is an annual report.\n52\nGuideline 4.2.4,\nparagraph 56\nSome respondents indicated that AML/CFT compliance officer\ndoes not necessarily have to train the staff himself/herself, but\ncan delegate this task. They requested to acknowledge this in the\nguidelines.\nMore generally, several respondents requested clarifications\nthat the AML/CFT compliance officer does not perform the listed\ntasks on his/her own, but can be helped by employees working\nin the AML/CFT compliance unit or function.\nThe AML/CFT compliance officer will not need to be personally\ninvolved in each training, and this is already reflected in the choice\nof the term ‘oversee’ (and not ‘deliver’) in paragraph 56.\nMore generally, the AML/CFT compliance officer can have\ndedicated staff/employees working under his/her direction. In that\nregard, paragraph 16 a) explicitly makes reference to a ‘dedicated\nAML/CFT unit to assist the AML/CFT compliance officer’.\nNone\nGuideline 4.2.4,\nparagraph 58 c)\nOne respondent indicated that the guidelines should not\nprescribe the necessity to train IT developers and IT operational\npersonnel as they do not have any customer contact and will not\nbe monitoring transactions or similar, and are therefore highly\nunlikely to detect suspicious activity.\nAgreement for deleting the requirement to train IT software\ndevelopers for AML/CFT purposes unless their activity is captured\nunder the other points 58 a) or 58 b).\nChange introduced in\nparagraph 58 c).\nGuideline 4.2.5. One respondent requested to consider the incorporation of\nguidelines for the activities of the internal audit function which is\ncurrently not captured by this consultation paper.\nThe current guidelines do not have a mandate to detail the\nresponsibilities and activities of the internal audit function. Please\nrefer to the EBA’s guidelines on internal governance, published on\n2 July 2021.\nInitial paragraph 63 deleted\nfrom the guidelines.\nGuideline 4.2.6,\nparagraph 68\nA large number of respondents challenged the list of non-\noutsourceable strategic decisions as indicated in paragraph 68.\nSeveral respondents also questioned the principle that intra-\ngroup outsourcing should be subject to the same regulatory\nframework as outsourcing to service providers outside the group.\nThey argue that outsourcing outside of a group bears higher risk\n(e.g. operational risk).\nThe ESAs guidelines on outsourcing set out key principles of the\noutsourcing arrangements which remain valid in the context of the\noutsourcing of operational functions of the AML/CFT compliance\nofficer. The guidelines have been further clarified.\nChange introduced in\nparagraph 68.\nGuideline 4.2.6,\nparagraph 72 a)\nOne respondent specifically requested that the inventory of\nintra-group AML/CFT outsourcing should be established and kept\nby the concerned entity which is outsourcing (as opposed to the\nparent company). This is to ease the burden on the parent entity.\nAgreement that the inventory of intra-group AML/CFT outsourcing\nshould be kept by the outsourcing entity, as this thinking is also\naligned with the principle that the responsibility of outsourcing\nremains with the entity. Such an inventory should be made\navailable to the parent company for its consultation.\nChange introduced in\nparagraph 72 a).\nFeedback on responses to Question 4: Do you have any comments on Guideline 4.3. ‘Organisation of the AML/CFT compliance function at group\nlevel’?\n53\nGuideline Summary of responses received EBA analysis Amendments to the proposal\nGuideline 4.3 Several respondents requested clarification on how the whole of\nsection 4.3 of the guidelines would be applicable to cross-border\ngroups whereby the parent entity is not an obliged entity under\nDirective (EU) 2015/849 either because of the parent entity’s\nlegal form (e.g. holding company) or because the parent entity is\nestablished in a third country outside Europe.\nThese guidelines are based on Directive (EU) 2015/849. It was\ntherefore clarified that where a parent company is not an obliged\nentity under Directive (EU) 2015/849, section 4.3 should not be\napplicable to the parent entity (note, however, that branches and\nsubsidiaries of such a parent entity which are themselves obliged\nentities, if located in the Member States, should be compliant with\nother sections of these guidelines).\nChange introduced in\nparagraph 77 to make the\nscope of application explicit\nand clear.\nGuideline 4.3.2,\nparagraph 77\nOne respondent requested clarifications on how the cartography\nof risks exercise at a group level should be coordinated with the\nindividual entities’ risk assessments.\nIt is the responsibility of the individual entities to perform their\nown AML/CFT risk assessments, but the parent entity‘s\nresponsibility to provide a consistent methodology.\nChange introduced to\nparagraph 77.\nGuideline 4.3.3,\nparagraph 79 a)\nOne respondent requested clarification as to whether, in banking\ngroups where the AML/CFT function is outsourced to the parent\ncompany, the member of the management body responsible for\nAML/CFT should be appointed only at the parent company level\nor in each entity of the group, both located in the same Member\nState as the parent company or in another Member State / third\ncountries, including non-banking entities subject to AML/CFT\nregulation.\nThere needs to be a designation of a member of the management\nbody responsible for AML/CFT in every subsidiary/entity of the\ngroup. An AML/CFT responsible at the group level is not sufficient.\nThis requirement is also coherent with section 4.1 of these\nguidelines.\nNone\nGuideline 4.3.3,\nparagraph 79\nThree respondents requested clarifications on what is meant by\n‘group management body’.\nIt was clarified that ‘group management body’ refers to the\n‘management body of the parent company’.\nRewording of paragraph 79\nGuideline 4.3.3,\nparagraph 81\nOne respondent proposed to add a requirement, in the list of\ntasks of the group AML/CFT compliance officer under paragraph\n81, that the group AML/CFT compliance officer should be\ninvolved in the recruitment and/or replacement of the AML/CFT\ncompliance officers in the entities of the group.\nThe systematic involvement of the group-level AML/CFT\ncompliance officer in the designation of AML/CFT compliance\nofficers of the group entities is not a Directive (EU) 2015/849\nrequirement and may pose several implementation issues such as:\nthe shift of responsibility for the selection of the candidate from\nthe entity toward the group; legal issues around the\ncontractualisation of the employment; and, in cases of bigger\nfinancial institutions with a large number of entities in the group,\noperational/resource issues for the group AML/CFT compliance\nofficer to find time to allocate to this task.\nNone\n54\nGuideline 4.3.3,\nparagraph 82\nSeveral respondents indicated that the list of elements to be\nincluded in the activity report of the group AML/CFT compliance\nofficer, as described under paragraph 82, is excessive, too\nprescriptive and detailed, and sometimes ‘create confusion’\nbetween the tasks of the first and second lines of defence.\nAs was the case with paragraph 50 on the activity report of the\nAML/CFT compliance officer, this specific part of the guidelines has\nbeen significantly revised and shortened.\nChanges introduced in\nparagraph 82 and clarified\nthat it is an annual report.\nFeedback on responses to Question 5: Do you have any comments on Guideline 4.4. ‘Review of the AML/CFT compliance function by competent\nauthorities’?\nNote: responses received on this specific question were taken on board when finalising the revised Risk-based Supervision Guidelines (EBA/GL/2021/16), published on 16 December 2021.",
+      "parent_section": "4.1"
+    }
+  ]
+}
