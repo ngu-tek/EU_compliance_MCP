@@ -49,6 +49,8 @@
 | AIFMD | 71 | — |
 | SFDR (ESG Disclosure) | 20 | 24 |
 | EU Taxonomy | 27 | 23 |
+| AMLR (Anti-Money Laundering Regulation) | 96 | 57 |
+| AMLD6 (Sixth AML Directive) | 80 | 11 |
 
 ## Product Safety & Sustainability
 | Regulation | Articles | Definitions |
