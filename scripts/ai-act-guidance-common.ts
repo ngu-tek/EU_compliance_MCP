@@ -49,6 +49,13 @@ export interface GuidanceDocConfig {
    */
   minSections: number;
   allowFullDocFallback?: boolean;
+  /** User-Agent for the PDF fetch. Some hosts (EBA) refuse the default. */
+  userAgent?: string;
+  /**
+   * Keep every parsed section. A repeated number gets a '#2', '#3' suffix
+   * instead of overwriting the earlier section.
+   */
+  keepRepeatedSections?: boolean;
 }
 
 export interface ParsedSection {
@@ -58,11 +65,17 @@ export interface ParsedSection {
   parentSection: string | null;
 }
 
-export async function fetchPdf(url: string, retries = 3): Promise<Buffer> {
+const DEFAULT_USER_AGENT = 'Ansvar-MCP-Ingestion/1.0 (compliance research)';
+
+export async function fetchPdf(
+  url: string,
+  retries = 3,
+  userAgent = DEFAULT_USER_AGENT,
+): Promise<Buffer> {
   for (let i = 0; i < retries; i++) {
     try {
       const res = await fetch(url, {
-        headers: { 'User-Agent': 'Ansvar-MCP-Ingestion/1.0 (compliance research)' },
+        headers: { 'User-Agent': userAgent },
       });
       if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
       return Buffer.from(await res.arrayBuffer());
@@ -109,6 +122,8 @@ export async function extractPdfText(pdfBuffer: Buffer): Promise<string> {
  * ('1.', '2)') are accepted as section boundaries when followed by a
  * capitalised title.
  */
+const TOC_LINE = /(?:_{4,}|\.{6,})\s*\d+\s*$/;
+
 export function parseSections(text: string): ParsedSection[] {
   const sections: ParsedSection[] = [];
   const lines = text.split('\n');
@@ -118,8 +133,9 @@ export function parseSections(text: string): ParsedSection[] {
   for (const line of lines) {
     const trimmed = line.trim();
     if (!trimmed) continue;
+    if (TOC_LINE.test(trimmed)) continue;
     const sectionMatch =
-      trimmed.match(/^(\d+(?:\.\d+)+)\s+(.{3,})/) ||
+      trimmed.match(/^(\d+(?:\.\d+)+)\.?\s+(.{3,})/) ||
       trimmed.match(/^(\d+)[\.\)]\s+([A-Z].{2,})/);
     if (sectionMatch) {
       if (current) {
@@ -157,7 +173,7 @@ export async function ingestGuidanceDocument(config: GuidanceDocConfig): Promise
     // Multi-chapter document: fetch each PDF, parse sections, apply prefix.
     for (const entry of config.pdfUrls) {
       console.log(`Fetching PDF: ${entry.url}${entry.sectionPrefix ? ` (prefix: ${entry.sectionPrefix})` : ''}`);
-      const pdfBuffer = await fetchPdf(entry.url);
+      const pdfBuffer = await fetchPdf(entry.url, 3, config.userAgent);
       console.log(`  ${(pdfBuffer.length / 1024).toFixed(0)} KB`);
       const text = await extractPdfText(pdfBuffer);
       console.log(`  Extracted ${text.length} chars of text`);
@@ -182,7 +198,7 @@ export async function ingestGuidanceDocument(config: GuidanceDocConfig): Promise
     console.log(`  Total: ${sections.length} sections across ${config.pdfUrls.length} PDFs`);
   } else {
     console.log(`Fetching PDF: ${config.pdfUrl}`);
-    const pdfBuffer = await fetchPdf(config.pdfUrl);
+    const pdfBuffer = await fetchPdf(config.pdfUrl, 3, config.userAgent);
     console.log(`  ${(pdfBuffer.length / 1024).toFixed(0)} KB`);
 
     const text = await extractPdfText(pdfBuffer);
@@ -216,7 +232,17 @@ export async function ingestGuidanceDocument(config: GuidanceDocConfig): Promise
     }
   }
 
+  if (config.keepRepeatedSections) sections = suffixRepeatedNumbers(sections);
   writeGuidanceSeed(config, sections);
+}
+
+export function suffixRepeatedNumbers(sections: ParsedSection[]): ParsedSection[] {
+  const seen = new Map<string, number>();
+  return sections.map((sec) => {
+    const count = (seen.get(sec.sectionNumber) ?? 0) + 1;
+    seen.set(sec.sectionNumber, count);
+    return count === 1 ? sec : { ...sec, sectionNumber: `${sec.sectionNumber}#${count}` };
+  });
 }
 
 /**
