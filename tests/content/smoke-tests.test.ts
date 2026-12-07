@@ -193,7 +193,7 @@ describe('Content Smoke Tests (Critical Articles)', () => {
       .prepare('SELECT COUNT(*) as count FROM regulations')
       .get() as { count: number };
 
-    expect(regulationCount.count).toBe(97);
+    expect(regulationCount.count).toBe(99);
   });
 
   it('validates sampled articles represent diverse characteristics', () => {
@@ -203,6 +203,6 @@ describe('Content Smoke Tests (Critical Articles)', () => {
 
     // Production DB should have 4,054 articles (after financial regulations expansion)
     expect(articleCount.count).toBeGreaterThan(3500);
-    expect(articleCount.count).toBeLessThan(5000);
+    expect(articleCount.count).toBeLessThan(5500);
   });
 });

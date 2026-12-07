@@ -43,7 +43,9 @@
       { "id": "MIFIR", "name": "MiFIR", "articles": 55, "definitions": 47 },
       { "id": "AIFMD", "name": "Alternative Investment Fund Managers Directive", "articles": 71, "definitions": null },
       { "id": "SFDR", "name": "Sustainable Finance Disclosure Regulation", "articles": 20, "definitions": 24 },
-      { "id": "EU_TAXONOMY", "name": "EU Taxonomy Regulation", "articles": 27, "definitions": 23 }
+      { "id": "EU_TAXONOMY", "name": "EU Taxonomy Regulation", "articles": 27, "definitions": 23 },
+      { "id": "AMLR", "name": "Anti-Money Laundering Regulation", "articles": 96, "definitions": 57 },
+      { "id": "AMLD6", "name": "Sixth Anti-Money Laundering Directive", "articles": 80, "definitions": 11 }
     ],
     "product_safety_sustainability": [
       { "id": "CHIPS_ACT", "name": "European Chips Act", "articles": 41, "definitions": 24 },
