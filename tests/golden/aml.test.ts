@@ -123,4 +123,19 @@ describe('AML package (golden contract)', () => {
     const section = await getGuidanceSection(db, { document_id: 'EBA_GL_2024_01', section_number: '21.1' });
     expect(section?.content.toLowerCase()).toContain('crypto');
   });
+
+  it('list_guidance returns both FATF virtual asset documents', async () => {
+    const ids = (await listGuidance(db, { issuing_body: 'FATF' })).map((r) => r.id);
+    expect(ids).toEqual(expect.arrayContaining(['FATF_GUIDANCE_VA_VASP_2021', 'FATF_RED_FLAGS_VA_2020']));
+  });
+
+  it('get_guidance_section returns the FATF travel rule paragraph for VASPs', async () => {
+    const section = await getGuidanceSection(db, { document_id: 'FATF_GUIDANCE_VA_VASP_2021', section_number: '179' });
+    expect(section?.content).toContain('Recommendation 16 apply to VASPs');
+  });
+
+  it('search_guidance finds the private wallet red flag in the FATF indicators', async () => {
+    const hits = await searchGuidance(db, { query: 'private wallet', document_id: 'FATF_RED_FLAGS_VA_2020' });
+    expect(hits.length).toBeGreaterThan(0);
+  });
 });

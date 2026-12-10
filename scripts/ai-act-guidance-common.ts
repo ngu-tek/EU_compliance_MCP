@@ -5,7 +5,7 @@
  * data/seed/guidance/<id>.json. build-db.ts is the single writer to the
  * SQLite DB and picks up every seed file on rebuild.
  */
-import { mkdirSync, writeFileSync } from 'fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
@@ -49,6 +49,11 @@ export interface GuidanceDocConfig {
    */
   minSections: number;
   allowFullDocFallback?: boolean;
+  /**
+   * Read the PDF from this local path instead of pdfUrl. pdfUrl stays the
+   * provenance. For hosts behind a JS challenge (FATF) that refuse scripts.
+   */
+  localPdf?: string;
   /** User-Agent for the PDF fetch. Some hosts (EBA) refuse the default. */
   userAgent?: string;
   /**
@@ -197,8 +202,10 @@ export async function ingestGuidanceDocument(config: GuidanceDocConfig): Promise
     }
     console.log(`  Total: ${sections.length} sections across ${config.pdfUrls.length} PDFs`);
   } else {
-    console.log(`Fetching PDF: ${config.pdfUrl}`);
-    const pdfBuffer = await fetchPdf(config.pdfUrl, 3, config.userAgent);
+    console.log(`Reading PDF: ${config.localPdf ?? config.pdfUrl}`);
+    const pdfBuffer = config.localPdf
+      ? readFileSync(config.localPdf)
+      : await fetchPdf(config.pdfUrl, 3, config.userAgent);
     console.log(`  ${(pdfBuffer.length / 1024).toFixed(0)} KB`);
 
     const text = await extractPdfText(pdfBuffer);
