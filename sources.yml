@@ -108,6 +108,20 @@ sources:
     update_mechanism: manual
     update_frequency: every two years
 
+  - name: Financial Action Task Force (FATF)
+    url: https://www.fatf-gafi.org/en/publications.html
+    authority: international standard setter
+    description: >
+      Non-binding FATF guidance on virtual assets and VASPs and the virtual asset
+      red flag indicators. The site refuses scripts, so the PDFs are downloaded by hand.
+    data_types:
+      - guidance sections
+    ingestion_method: local PDF and section parse
+    ingestion_scripts:
+      - scripts/ingest-fatf-guidance.ts
+    update_mechanism: manual
+    update_frequency: as-needed
+
 derived_data:
   - name: Applicability Rules
     description: >
