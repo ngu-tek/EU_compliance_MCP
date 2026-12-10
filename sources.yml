@@ -93,6 +93,21 @@ sources:
     update_mechanism: manual
     update_frequency: as-needed
 
+  - name: European Commission supranational risk assessment
+    url: https://finance.ec.europa.eu/publications/supranational-risk-assessment-report_en
+    authority: official report
+    description: >
+      Commission report on ML/TF risks affecting the internal market and its staff
+      working document with the risk sheets per product and sector, incl. crypto-assets.
+      PDFs come from Publications Office Cellar.
+    data_types:
+      - guidance sections
+    ingestion_method: PDF fetch and section parse
+    ingestion_scripts:
+      - scripts/ingest-aml-guidance.ts
+    update_mechanism: manual
+    update_frequency: every two years
+
 derived_data:
   - name: Applicability Rules
     description: >

@@ -55,6 +55,8 @@ describe('AML package (golden contract)', () => {
         'AMLA_RTS_CDD_19_9',
         'AMLA_ITS_STR_FORMAT',
         'AMLA_CP_GL_OUTSOURCING',
+        'AMLA_FACTSHEET_ONGOING_MONITORING',
+        'AMLA_RTS_GROUP_POLICIES',
       ]),
     );
   });
@@ -72,6 +74,39 @@ describe('AML package (golden contract)', () => {
         'EBA_GL_2023_04',
       ]),
     );
+  });
+
+  it.each([
+    'AMLA_FACTSHEET_ONGOING_MONITORING',
+    'AMLA_RTS_GROUP_POLICIES',
+    'EC_SNRA_2022',
+    'EC_SNRA_2022_SWD',
+  ])('list_guidance returns %s with sections', async (id) => {
+    const doc = (await listGuidance(db, {})).find((d) => d.id === id);
+    expect(doc?.section_count).toBeGreaterThan(0);
+  });
+
+  it.each(['AMLA_GL_BWRA', 'AMLA_GL_ONGOING_MONITORING'])(
+    'list_guidance gives the date of application of %s',
+    async (id) => {
+      const doc = (await listGuidance(db, { issuing_body: 'AMLA' })).find((d) => d.id === id);
+      expect(doc?.metadata).toMatchObject({ applies_from: '2028-01-01', prepare_from: '2027-07-10' });
+    },
+  );
+
+  it('list_guidance gives the BWRA alignment deadline', async () => {
+    const doc = (await listGuidance(db, { issuing_body: 'AMLA' })).find((d) => d.id === 'AMLA_GL_BWRA');
+    expect(doc?.metadata).toMatchObject({ bwra_aligned_by: '2028-12-31' });
+  });
+
+  it('search_guidance finds group-wide information sharing in the group policies RTS', async () => {
+    const hits = await searchGuidance(db, { query: 'group-wide information sharing', document_id: 'AMLA_RTS_GROUP_POLICIES' });
+    expect(hits.length).toBeGreaterThan(0);
+  });
+
+  it('search_guidance finds the crypto-asset risk sheet in the SNRA staff working document', async () => {
+    const hits = await searchGuidance(db, { query: 'crypto-asset service providers', document_id: 'EC_SNRA_2022_SWD' });
+    expect(hits.length).toBeGreaterThan(0);
   });
 
   it('search_guidance finds the business-wide risk assessment guidelines', async () => {

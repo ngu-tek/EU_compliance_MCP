@@ -69,6 +69,8 @@ export interface GuidanceDocumentSummary {
   date_revised: string | null;
   status: string;
   section_count: number;
+  /** Dates of application, binding status, target articles and other per-document facts. */
+  metadata: Record<string, unknown> | null;
 }
 
 export async function searchGuidance(
@@ -203,6 +205,7 @@ export async function listGuidance(
       gd.date_published,
       gd.date_revised,
       gd.status,
+      gd.metadata,
       COUNT(gs.rowid) AS section_count
     FROM guidance_documents gd
     LEFT JOIN guidance_sections gs ON gs.document_id = gd.id
@@ -212,5 +215,7 @@ export async function listGuidance(
   `;
 
   const result = await db.query(sql, params);
-  return result.rows as GuidanceDocumentSummary[];
+  return (result.rows as Array<Omit<GuidanceDocumentSummary, 'metadata'> & { metadata: string | null }>).map(
+    (row) => ({ ...row, metadata: row.metadata ? JSON.parse(row.metadata) : null }),
+  );
 }
