@@ -507,7 +507,7 @@ export const TOOLS: ToolDefinition[] = [
   {
     name: 'list_guidance',
     description:
-      'List available guidance documents, optionally filtered by issuing body or related regulation. Shows document titles, references, dates, and section counts.',
+      'List available guidance documents, optionally filtered by issuing body or related regulation. Shows document titles, references, dates, status, metadata (such as dates of application) and section counts.',
     inputSchema: {
       type: 'object',
       properties: {
