@@ -4,6 +4,8 @@ import { ingestGuidanceDocument, sleep, type GuidanceDocConfig } from './ai-act-
 
 const AMLA = 'https://www.amla.europa.eu/document/download';
 const EBA = 'https://www.eba.europa.eu/sites/default/files';
+const CELLAR = 'https://publications.europa.eu/resource/cellar';
+const EURLEX = 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:';
 const BROWSER_UA = 'Mozilla/5.0 (compatible; EU-Compliance-MCP/1.0)';
 
 type Doc = Omit<GuidanceDocConfig, 'pageUrl' | 'issuingBody'> & { pageUrl?: string };
@@ -16,6 +18,10 @@ function eba(doc: Doc): GuidanceDocConfig {
   return { issuingBody: 'EBA', pageUrl: doc.pdfUrl, userAgent: BROWSER_UA, keepRepeatedSections: true, ...doc };
 }
 
+function commission(doc: Doc): GuidanceDocConfig {
+  return { issuingBody: 'European Commission', pageUrl: doc.pdfUrl, keepRepeatedSections: true, ...doc };
+}
+
 export const AML_GUIDANCE: GuidanceDocConfig[] = [
   amla({
     id: 'AMLA_GL_BWRA',
@@ -25,14 +31,22 @@ export const AML_GUIDANCE: GuidanceDocConfig[] = [
     pdfUrl: `${AMLA}/7d7a7071-aa17-4a5d-a726-108047df1a81_en?filename=Final%20Report%20-%20Guidelines%20under%2010%284%29%20AMLR.pdf`,
     relatedRegulation: 'AMLR',
     status: 'published',
-    metadata: { applies_from: '2027-07-10', target_articles: ['10'] },
+    metadata: {
+      applies_from: '2028-01-01',
+      applies_from_football: '2029-07-10',
+      bwra_aligned_by: '2028-12-31',
+      prepare_from: '2027-07-10',
+      replaces: 'EBA guidelines on the same subject (AMLAR Art 54(5)); AMLA and EBA publish the list before 2027-07-10',
+      press_release: '2026-12-02',
+      target_articles: ['10'],
+    },
     minSections: 10,
   }),
   amla({
     id: 'AMLA_EXPLAINER_BWRA',
     title: 'Explainer: Guidelines on the business-wide risk assessment',
     reference: null,
-    datePublished: '2026-11-27',
+    datePublished: '2026-12-02',
     pdfUrl: `${AMLA}/c9f4296a-703d-4f6e-8bca-234b3f7a65e0_en?filename=Explainer%20-%20GLs%20on%20business-wide%20risk%20assessment.pdf`,
     relatedRegulation: 'AMLR',
     status: 'published',
@@ -58,19 +72,49 @@ export const AML_GUIDANCE: GuidanceDocConfig[] = [
     pdfUrl: `${AMLA}/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en?filename=Final%20Report%20-%20Guidelines%20under%2026%285%29%20AMLR.pdf`,
     relatedRegulation: 'AMLR',
     status: 'published',
-    metadata: { applies_from: '2027-07-10', target_articles: ['26'] },
+    metadata: {
+      applies_from: '2028-01-01',
+      applies_from_football: '2029-07-10',
+      prepare_from: '2027-07-10',
+      replaces: 'EBA guidelines on the same subject (AMLAR Art 54(5)); AMLA and EBA publish the list before 2027-07-10',
+      press_release: '2026-12-02',
+      target_articles: ['26'],
+    },
     minSections: 10,
   }),
   amla({
     id: 'AMLA_EXPLAINER_ONGOING_MONITORING',
     title: 'Explainer: Guidelines on ongoing monitoring of a business relationship',
     reference: null,
-    datePublished: '2026-11-27',
+    datePublished: '2026-12-02',
     pdfUrl: `${AMLA}/aa9e71e9-3b53-4c5a-9473-ba8943c8e38e_en?filename=Explainer%20-%20GLs%20on%20ongoing%20monitoring.pdf`,
     relatedRegulation: 'AMLR',
     status: 'published',
     metadata: { binding: false, target_articles: ['26'] },
     minSections: 3,
+  }),
+  amla({
+    id: 'AMLA_FACTSHEET_ONGOING_MONITORING',
+    title: 'Factsheet: Guidelines on ongoing monitoring of a business relationship',
+    reference: null,
+    datePublished: '2026-12-02',
+    pdfUrl: `${AMLA}/32d3b20f-bff9-4e86-81d0-b062a8aff2e0_en?filename=Factsheet%20-%20GLs%20on%20ongoing%20monitoring.pdf`,
+    relatedRegulation: 'AMLR',
+    status: 'published',
+    metadata: { binding: false, target_articles: ['26'] },
+    minSections: 3,
+    allowFullDocFallback: true,
+  }),
+  amla({
+    id: 'AMLA_RTS_GROUP_POLICIES',
+    title: 'Draft RTS on group-wide minimum requirements and additional measures for branches and subsidiaries in third countries under Articles 16(4) and 17(3) AMLR',
+    reference: 'AMLR Art 16(4), 17(3)',
+    datePublished: '2026-09-30',
+    pdfUrl: `${AMLA}/ffcb26fd-0a0e-4f4f-9c3d-9f3ce0a283b5_en?filename=Final%20Report%20-%20draft%20RTS%2016%284%29%20and%2017%283%29%20AMLR.pdf`,
+    relatedRegulation: 'AMLR',
+    status: 'draft',
+    metadata: { stage: 'final report, pending Commission adoption', target_articles: ['16', '17'] },
+    minSections: 10,
   }),
   amla({
     id: 'AMLA_RTS_CDD',
@@ -85,7 +129,7 @@ export const AML_GUIDANCE: GuidanceDocConfig[] = [
   }),
   amla({
     id: 'AMLA_RTS_CDD_19_9',
-    title: 'Draft RTS on the information necessary for customer due diligence under Article 19(9) AMLR',
+    title: 'Draft RTS on criteria for identifying business relationships, occasional and linked transactions and lower thresholds under Article 19(9) AMLR',
     reference: 'AMLR Art 19(9)',
     datePublished: '2026-09-30',
     pdfUrl: `${AMLA}/32e5aea0-52dc-4b0c-b93a-b0dd373fcd0f_en?filename=Final%20Report%20-%20draft%20RTS%20under%20Article%2019%289%29%20AMLR.pdf`,
@@ -197,6 +241,30 @@ export const AML_GUIDANCE: GuidanceDocConfig[] = [
     status: 'current',
     metadata: { legal_basis: 'Directive (EU) 2015/849 Art 8, 45' },
     minSections: 5,
+  }),
+  commission({
+    id: 'EC_SNRA_2022',
+    title: 'Supranational risk assessment report 2022: risk of money laundering and terrorist financing affecting the internal market and relating to cross-border activities',
+    reference: 'COM(2022) 554',
+    datePublished: '2022-10-27',
+    pdfUrl: `${CELLAR}/5469f20f-55ee-11ed-92ed-01aa75ed71a1.0024.02/DOC_1`,
+    pageUrl: `${EURLEX}52022DC0554`,
+    relatedRegulation: 'AMLD6',
+    status: 'published',
+    metadata: { celex: '52022DC0554', legal_basis: 'Directive (EU) 2015/849 Art 6', annex: 'EC_SNRA_2022_SWD' },
+    minSections: 10,
+  }),
+  commission({
+    id: 'EC_SNRA_2022_SWD',
+    title: 'Staff working document accompanying the supranational risk assessment report 2022 (risk analysis by product and sector, incl. crypto-assets)',
+    reference: 'SWD(2022) 344',
+    datePublished: '2022-10-27',
+    pdfUrl: `${CELLAR}/f1c4e282-55ef-11ed-92ed-01aa75ed71a1.0001.02/DOC_1`,
+    pageUrl: `${EURLEX}52022SC0344`,
+    relatedRegulation: 'AMLD6',
+    status: 'published',
+    metadata: { celex: '52022SC0344', accompanies: 'EC_SNRA_2022' },
+    minSections: 50,
   }),
 ];
 

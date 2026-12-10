@@ -9,7 +9,11 @@
   "pdf_url": "https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en?filename=Final%20Report%20-%20Guidelines%20under%2026%285%29%20AMLR.pdf",
   "status": "published",
   "metadata": {
-    "applies_from": "2027-07-10",
+    "applies_from": "2028-01-01",
+    "applies_from_football": "2029-07-10",
+    "prepare_from": "2027-07-10",
+    "replaces": "EBA guidelines on the same subject (AMLAR Art 54(5)); AMLA and EBA publish the list before 2027-07-10",
+    "press_release": "2026-12-02",
     "target_articles": [
       "26"
     ]
