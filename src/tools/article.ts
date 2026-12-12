@@ -19,6 +19,12 @@ export function normalizeArticleNumber(input: string): string {
   const collapsed = input.replace(/_/g, ' ').trim().replace(/\s+/g, ' ');
   if (!collapsed) return '';
 
+  // Letter-suffixed annexes ("Annex Va", "Annex XIVa") keep the case of numeral and suffix.
+  const suffixedAnnex = collapsed.match(/^annex\s+([IVXLCDM]+[a-z]{1,3})$/i);
+  if (suffixedAnnex && /^[IVXLCDM]+[a-z]+$/.test(suffixedAnnex[1])) {
+    return `Annex ${suffixedAnnex[1]}`;
+  }
+
   // Match "annex" (any case) followed by a Roman numeral.
   const annexMatch = collapsed.match(/^annex\s+([ivxlcdm]+)$/i);
   if (annexMatch) {

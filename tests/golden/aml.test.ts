@@ -171,4 +171,11 @@ describe('AML package (golden contract)', () => {
     expect(result?.text).toContain('crypto-asset services, as defined in Regulation (EU) 2023/1114');
     expect(result?.text).toContain('crypto-asset wallet, account or custody services');
   });
+
+  it('get_article returns letter-suffixed annexes of Regulation 765/2006', async () => {
+    const va = await getArticle(db, { regulation: 'BELARUS_SANCTIONS', article: 'Annex Va' });
+    expect(va?.title).toContain('1f(1) and 1fa(1)');
+    const xiva = await getArticle(db, { regulation: 'BELARUS_SANCTIONS', article: 'annex XIVa' });
+    expect(xiva?.article_number).toBe('Annex XIVa');
+  });
 });

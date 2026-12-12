@@ -22,7 +22,7 @@ interface Article {
 }
 
 export interface Annex {
-  number: string; // canonical form: "Annex I" through "Annex XIII"
+  number: string; // canonical form: "Annex I", "Annex XIII", "Annex Va"
   title: string;
   text: string;
 }
@@ -66,7 +66,7 @@ export function parseAnnexes(html: string): Annex[] {
       flush();
       break;
     }
-    const match = line.match(/^ANNEX\s+([IVXLCDM]+)$/);
+    const match = line.match(/^ANNEX\s+([IVXLCDM]+[a-z]{0,3})$/);
     if (match) {
       flush();
       current = { roman: match[1], titleLines: [], bodyLines: [] };
