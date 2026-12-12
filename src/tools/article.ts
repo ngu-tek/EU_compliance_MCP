@@ -12,6 +12,8 @@ import { buildArticleSourceUrl } from '../utils/eur-lex-url.js';
  *
  * Empty or whitespace-only input returns "".
  */
+const VALID_ROMAN = /^M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/;
+
 export function normalizeArticleNumber(input: string): string {
   if (!input) return '';
 
@@ -19,10 +21,11 @@ export function normalizeArticleNumber(input: string): string {
   const collapsed = input.replace(/_/g, ' ').trim().replace(/\s+/g, ' ');
   if (!collapsed) return '';
 
-  // Letter-suffixed annexes ("Annex Va", "Annex XIVa") keep the case of numeral and suffix.
-  const suffixedAnnex = collapsed.match(/^annex\s+([IVXLCDM]+[a-z]{1,3})$/i);
-  if (suffixedAnnex && /^[IVXLCDM]+[a-z]+$/.test(suffixedAnnex[1])) {
-    return `Annex ${suffixedAnnex[1]}`;
+  // Letter-suffixed annexes ("Annex Va", "Annex Vc", "Annex XIVa") keep their suffix,
+  // unless the whole reference is a valid Roman numeral in mixed case ("Annex Xiv").
+  const suffixedAnnex = collapsed.match(/^annex\s+([IVXLCDM]+)([a-z]{1,3})$/i);
+  if (suffixedAnnex && !VALID_ROMAN.test((suffixedAnnex[1] + suffixedAnnex[2]).toUpperCase())) {
+    return `Annex ${suffixedAnnex[1].toUpperCase()}${suffixedAnnex[2].toLowerCase()}`;
   }
 
   // Match "annex" (any case) followed by a Roman numeral.

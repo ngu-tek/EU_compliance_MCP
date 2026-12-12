@@ -179,6 +179,15 @@ describe('normalizeArticleNumber', () => {
     expect(normalizeArticleNumber('ANNEX_III')).toBe('Annex III');
     expect(normalizeArticleNumber('Annex  XIII')).toBe('Annex XIII');
     expect(normalizeArticleNumber(' Annex V ')).toBe('Annex V');
+    expect(normalizeArticleNumber('Annex Iv')).toBe('Annex IV');
+    expect(normalizeArticleNumber('Annex Xiv')).toBe('Annex XIV');
+  });
+
+  it('keeps letter suffixes of annex numbers', () => {
+    expect(normalizeArticleNumber('Annex Va')).toBe('Annex Va');
+    expect(normalizeArticleNumber('annex vc')).toBe('Annex Vc');
+    expect(normalizeArticleNumber('ANNEX XIVA')).toBe('Annex XIVa');
+    expect(normalizeArticleNumber('Annex Vba')).toBe('Annex Vba');
   });
 
   it('returns empty string for empty or whitespace-only input', () => {
