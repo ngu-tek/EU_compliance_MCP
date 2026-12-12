@@ -56,6 +56,8 @@ export interface GuidanceDocConfig {
   localPdf?: string;
   /** User-Agent for the PDF fetch. Some hosts (EBA) refuse the default. */
   userAgent?: string;
+  /** Read only these PDF pages (1-based, inclusive). For one PDF that holds several documents. */
+  pages?: { first: number; last: number };
   /**
    * Keep every parsed section. A repeated number gets a '#2', '#3' suffix
    * instead of overwriting the earlier section.
@@ -97,12 +99,20 @@ export function sleep(ms: number): Promise<void> {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-export async function extractPdfText(pdfBuffer: Buffer): Promise<string> {
+export async function extractPdfText(
+  pdfBuffer: Buffer,
+  pages?: { first: number; last: number },
+): Promise<string> {
   const pdfjsLib = await import('pdfjs-dist/legacy/build/pdf.mjs');
   const uint8 = new Uint8Array(pdfBuffer);
   const pdfDoc = await pdfjsLib.getDocument({ data: uint8 }).promise;
+  const first = pages?.first ?? 1;
+  const last = pages?.last ?? pdfDoc.numPages;
+  if (first < 1 || last > pdfDoc.numPages || first > last) {
+    throw new Error(`Page range ${first}-${last} is outside the PDF (${pdfDoc.numPages} pages)`);
+  }
   const parts: string[] = [];
-  for (let i = 1; i <= pdfDoc.numPages; i++) {
+  for (let i = first; i <= last; i++) {
     const page = await pdfDoc.getPage(i);
     const content = await page.getTextContent();
     let lastY: number | null = null;
@@ -208,7 +218,7 @@ export async function ingestGuidanceDocument(config: GuidanceDocConfig): Promise
       : await fetchPdf(config.pdfUrl, 3, config.userAgent);
     console.log(`  ${(pdfBuffer.length / 1024).toFixed(0)} KB`);
 
-    const text = await extractPdfText(pdfBuffer);
+    const text = await extractPdfText(pdfBuffer, config.pages);
     console.log(`  Extracted ${text.length} chars of text`);
     rawChunks.push({ prefix: 'full', text });
 

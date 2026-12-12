@@ -7,6 +7,8 @@ const EBA = 'https://www.eba.europa.eu/sites/default/files';
 const CELLAR = 'https://publications.europa.eu/resource/cellar';
 const EURLEX = 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:';
 const BROWSER_UA = 'Mozilla/5.0 (compatible; EU-Compliance-MCP/1.0)';
+// One final report holds both EBA/GL/2024/14 (pages 1-25) and EBA/GL/2024/15 (pages 26-76).
+const RESTRICTIVE_MEASURES_REPORT = `${EBA}/2024-11/eaeae49d-81a5-4154-8af9-5014f6ee8881/Final%20Report%20Guidelines%20restrictive%20measures%20.pdf`;
 
 type Doc = Omit<GuidanceDocConfig, 'pageUrl' | 'issuingBody'> & { pageUrl?: string };
 
@@ -192,10 +194,33 @@ export const AML_GUIDANCE: GuidanceDocConfig[] = [
     title: 'Guidelines on internal policies, procedures and controls to ensure the implementation of Union and national restrictive measures',
     reference: 'EBA/GL/2024/14',
     datePublished: '2024-11-14',
-    pdfUrl: `${EBA}/2024-11/eaeae49d-81a5-4154-8af9-5014f6ee8881/Final%20Report%20Guidelines%20restrictive%20measures%20.pdf`,
+    pdfUrl: RESTRICTIVE_MEASURES_REPORT,
+    pages: { first: 1, last: 25 },
+    relatedRegulation: 'CRD',
+    status: 'current',
+    metadata: {
+      legal_basis: 'Regulation (EU) No 1093/2010 Art 16',
+      addressees: 'Institutions under Directive 2013/36/EU, Directive (EU) 2015/2366 and Directive 2009/110/EC',
+      applies_from: '2025-12-30',
+      report_pages: '1-25',
+    },
+    minSections: 10,
+  }),
+  eba({
+    id: 'EBA_GL_2024_15',
+    title: 'Guidelines on internal policies, procedures and controls to ensure the implementation of Union and national restrictive measures under Regulation (EU) 2023/1113',
+    reference: 'EBA/GL/2024/15',
+    datePublished: '2024-11-14',
+    pdfUrl: RESTRICTIVE_MEASURES_REPORT,
+    pages: { first: 26, last: 76 },
     relatedRegulation: 'TFR',
     status: 'current',
-    metadata: { legal_basis: 'Regulation (EU) 2023/1113 Art 23' },
+    metadata: {
+      legal_basis: 'Regulation (EU) 2023/1113 Art 23',
+      addressees: 'PSPs and CASPs under Regulation (EU) 2023/1113',
+      applies_from: '2025-12-30',
+      report_pages: '26-76',
+    },
     minSections: 10,
   }),
   eba({
