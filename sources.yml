@@ -83,8 +83,9 @@ sources:
     authority: regulatory guidance
     description: >
       European Banking Authority AML/CFT guidelines: ML/TF risk factors (incl. CASP
-      Guideline 21), restrictive measures, Travel Rule, compliance officer, remote
-      onboarding and access to financial services.
+      Guideline 21), restrictive measures (EBA/GL/2024/14 and EBA/GL/2024/15, one PDF
+      split by page range), Travel Rule, compliance officer, remote onboarding and
+      access to financial services.
     data_types:
       - guidance sections
     ingestion_method: PDF fetch and section parse

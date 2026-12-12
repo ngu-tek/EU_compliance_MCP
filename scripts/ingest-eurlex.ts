@@ -22,7 +22,7 @@ interface Article {
 }
 
 export interface Annex {
-  number: string; // canonical form: "Annex I" through "Annex XIII"
+  number: string; // canonical form: "Annex I", "Annex XIII", "Annex Va"
   title: string;
   text: string;
 }
@@ -66,7 +66,7 @@ export function parseAnnexes(html: string): Annex[] {
       flush();
       break;
     }
-    const match = line.match(/^ANNEX\s+([IVXLCDM]+)$/);
+    const match = line.match(/^ANNEX\s+([IVXLCDM]+[a-z]{0,3})$/);
     if (match) {
       flush();
       current = { roman: match[1], titleLines: [], bodyLines: [] };
@@ -206,6 +206,8 @@ const REGULATION_METADATA: Record<string, { id: string; full_name: string; effec
   '32023R1113': { id: 'TFR', full_name: 'Transfer of Funds Regulation', effective_date: '2024-12-30' },
   '32024R1624': { id: 'AMLR', full_name: 'Anti-Money Laundering Regulation', effective_date: '2027-07-10' },
   '32024L1640': { id: 'AMLD6', full_name: 'Sixth Anti-Money Laundering Directive', effective_date: '2027-07-10' },
+  // Restrictive measures (sanctions)
+  '02006R0765-20261015': { id: 'BELARUS_SANCTIONS', full_name: 'Council Regulation (EC) No 765/2006 — restrictive measures in view of the situation in Belarus and the involvement of Belarus in the Russian aggression against Ukraine', effective_date: '2006-05-20' },
   // Proposed financial regulations (COM documents)
   '52023PC0366': { id: 'PSD3', full_name: 'Payment Services Directive 3 (Proposed)' },
   '52023PC0367': { id: 'PSR', full_name: 'Payment Services Regulation (Proposed)' },
@@ -408,7 +410,7 @@ function parseArticles(html: string, celexId: string): { articles: Article[]; de
       break;
     }
 
-    const articleStart = line.match(/^Article\s+(\d+[a-z]?)$/i);
+    const articleStart = line.match(/^Article\s+(\d+[a-z]{0,3})$/i);
     if (articleStart) {
       if (currentArticle && currentArticle.lines.length > 0) {
         articles.push({
@@ -458,9 +460,9 @@ function parseArticles(html: string, celexId: string): { articles: Article[]; de
   }
   const deduplicatedArticles = Array.from(articleMap.values())
     .sort((a, b) => {
-      // Extract numeric and letter parts (e.g., "5a" -> [5, "a"])
-      const matchA = a.number.match(/^(\d+)([a-z]?)$/);
-      const matchB = b.number.match(/^(\d+)([a-z]?)$/);
+      // Extract numeric and letter parts (e.g., "5a" -> [5, "a"], "1zc" -> [1, "zc"])
+      const matchA = a.number.match(/^(\d+)([a-z]{0,3})$/);
+      const matchB = b.number.match(/^(\d+)([a-z]{0,3})$/);
       if (!matchA || !matchB) return 0;
       
       const numA = parseInt(matchA[1]);
@@ -531,18 +533,20 @@ async function ingestRegulation(celexId: string, outputPath: string, useBrowser 
   const annexes = parseAnnexes(html);
   console.log(`Parsed ${annexes.length} annexes`);
 
-  // For AI Act specifically: rewrite Article 113 to contain only the transitional
-  // provisions (paragraphs 1-4) and validate the annex extraction. The stray
-  // ANNEX text that the article parser captured as part of Article 113 ends at
-  // the first ANNEX I marker.
+  // Without a "Done at" line before the annexes (AI Act, consolidated texts), the
+  // last article runs into them. Cut it at the first ANNEX I marker.
+  if (annexes.length > 0 && articles.length > 0) {
+    const last = articles[articles.length - 1];
+    const annexStart = last.text.search(/\n?ANNEX\s+I\b/);
+    if (annexStart > 0) {
+      last.text = last.text.slice(0, annexStart).replace(/\s*▼\S+\s*$/, '').trim();
+    }
+  }
+
   if (metadata?.id === 'AI_ACT') {
     const art113 = articles.find((a) => a.number === '113');
     if (!art113) {
       throw new Error('AI Act: Article 113 not found in parsed articles');
-    }
-    const annexStart = art113.text.search(/\n?ANNEX\s+I\b/);
-    if (annexStart > 0) {
-      art113.text = art113.text.slice(0, annexStart).trim();
     }
     validateAiActAnnexes(annexes, art113.text);
   }

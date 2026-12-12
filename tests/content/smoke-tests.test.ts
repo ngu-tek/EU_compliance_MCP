@@ -193,7 +193,7 @@ describe('Content Smoke Tests (Critical Articles)', () => {
       .prepare('SELECT COUNT(*) as count FROM regulations')
       .get() as { count: number };
 
-    expect(regulationCount.count).toBe(99);
+    expect(regulationCount.count).toBe(100);
   });
 
   it('validates sampled articles represent diverse characteristics', () => {

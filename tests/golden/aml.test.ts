@@ -6,6 +6,7 @@ import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { searchGuidance, listGuidance, getGuidanceSection } from '../../src/tools/guidance.js';
 import { getArticle } from '../../src/tools/article.js';
+import { searchRegulations } from '../../src/tools/search.js';
 import { createSqliteAdapter } from '../../src/database/sqlite-adapter.js';
 import type { DatabaseAdapter } from '../../src/database/types.js';
 
@@ -68,6 +69,7 @@ describe('AML package (golden contract)', () => {
         'EBA_GL_2021_02',
         'EBA_GL_2024_01',
         'EBA_GL_2024_14',
+        'EBA_GL_2024_15',
         'EBA_GL_2024_11',
         'EBA_GL_2022_05',
         'EBA_GL_2022_15',
@@ -137,5 +139,43 @@ describe('AML package (golden contract)', () => {
   it('search_guidance finds the private wallet red flag in the FATF indicators', async () => {
     const hits = await searchGuidance(db, { query: 'private wallet', document_id: 'FATF_RED_FLAGS_VA_2020' });
     expect(hits.length).toBeGreaterThan(0);
+  });
+
+  it('search_guidance finds EBA/GL/2024/15', async () => {
+    const hits = await searchGuidance(db, { query: 'EBA/GL/2024/15', issuing_body: 'EBA', limit: 50 });
+    expect(hits.some((h) => h.document_id === 'EBA_GL_2024_15')).toBe(true);
+  });
+
+  it('get_guidance_section returns EBA/GL/2024/15 paragraph 55 on screening system tests', async () => {
+    const section = await getGuidanceSection(db, { document_id: 'EBA_GL_2024_15', section_number: '4.4' });
+    expect(section?.content).toContain('55.PSPs and CASPs should regularly test their screening system settings');
+  });
+
+  it('EBA/GL/2024/14 holds only its own guidelines', async () => {
+    const doc = (await listGuidance(db, { issuing_body: 'EBA' })).find((d) => d.id === 'EBA_GL_2024_14');
+    expect(doc?.metadata).toMatchObject({ legal_basis: 'Regulation (EU) No 1093/2010 Art 16' });
+    const result = await db.query(
+      'SELECT document_id FROM guidance_sections WHERE content LIKE ?',
+      ['%55.PSPs and CASPs should regularly test%'],
+    );
+    expect(result.rows.map((r) => (r as { document_id: string }).document_id)).toEqual(['EBA_GL_2024_15']);
+  });
+
+  it('search_regulations finds Regulation 765/2006', async () => {
+    const hits = await searchRegulations(db, { query: '765/2006', limit: 50 });
+    expect(hits.some((h) => h.regulation === 'BELARUS_SANCTIONS')).toBe(true);
+  });
+
+  it('get_article returns the crypto-asset service ban in Regulation 765/2006', async () => {
+    const result = await getArticle(db, { regulation: 'BELARUS_SANCTIONS', article: '1u' });
+    expect(result?.text).toContain('crypto-asset services, as defined in Regulation (EU) 2023/1114');
+    expect(result?.text).toContain('crypto-asset wallet, account or custody services');
+  });
+
+  it('get_article returns letter-suffixed annexes of Regulation 765/2006', async () => {
+    const va = await getArticle(db, { regulation: 'BELARUS_SANCTIONS', article: 'Annex Va' });
+    expect(va?.title).toContain('1f(1) and 1fa(1)');
+    const xiva = await getArticle(db, { regulation: 'BELARUS_SANCTIONS', article: 'annex XIVa' });
+    expect(xiva?.article_number).toBe('Annex XIVa');
   });
 });
