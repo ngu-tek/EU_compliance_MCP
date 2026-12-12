@@ -95,11 +95,11 @@
   },
   {
     "id": "regulation-count",
-    "description": "Total regulation count is 99",
+    "description": "Total regulation count is 100",
     "tool": "about",
     "input": {},
     "assertions": [
-      { "path": "dataset.counts.regulations", "equals": 99 }
+      { "path": "dataset.counts.regulations", "equals": 100 }
     ]
   },
   {

@@ -51,6 +51,7 @@
 | EU Taxonomy | 27 | 23 |
 | AMLR (Anti-Money Laundering Regulation) | 96 | 57 |
 | AMLD6 (Sixth AML Directive) | 80 | 11 |
+| Council Regulation (EC) No 765/2006 (Belarus restrictive measures, consolidated) | 121 | — |
 
 ## Product Safety & Sustainability
 | Regulation | Articles | Definitions |
